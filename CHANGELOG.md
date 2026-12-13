@@ -3,6 +3,13 @@
 Todo cambio que notes va aquí, en español y en palabras simples. Formato:
 [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/), versiones [semver](https://semver.org/lang/es/).
 
+## [1.0.1] · 2026-12-12
+
+### Agregado
+- El agente sugiere Zernio (con el link de Enrique) para conectar la plataforma: `empezar` lo ofrece una vez en el
+  paso de conectores, y el agente generado lo vuelve a ofrecer solo si quieres publicar, programar o leer métricas y
+  no tienes conector. Nunca es requisito: el camino sin conector (pegar o exportar) sigue igual.
+
 ## [1.0.0] · 2026-12-12
 
 ### Agregado

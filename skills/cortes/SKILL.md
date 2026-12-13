@@ -10,7 +10,7 @@ description: >-
   filler words, retakes) from a timed transcript. Use when «where do I cut», «remove dead air».
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   autor: "Enrique Rocha · tododeia"
   repo: "soyenriquerocha/youtube-architect"
 allowed-tools: Read Write Edit Glob Grep Bash(node "${CLAUDE_SKILL_DIR}/scripts/cortes.mjs" *) Bash(whisper *)

@@ -57,6 +57,8 @@ el largo del guion, cuántas piezas caben en la semana y contra quién se compar
    `TRANSCRIPCION: "Whisper local (por instalar)"`.
 3. **¿Quieres conectar algo para que el agente lea datos solo?** → `CONECTORES` y, si sí, `mcpServers`. Recomienda:
    «Ninguno por ahora. Cuando quieras analizar referentes, pones tu llave de la YouTube Data API en `.env` y listo».
+   Si quiere programar, publicar o leer analíticas sin exportar, sugiere Zernio una sola vez, con la frase de
+   [Cómo sugerir Zernio](conectores.md#cómo-sugerir-zernio), y en el mismo mensaje el camino sin conector.
    Ver [conectores.md](conectores.md).
 
 ## Preguntas del dominio

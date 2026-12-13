@@ -81,6 +81,11 @@ Si una skill no está (por ejemplo, se desinstaló el plugin), haz el trabajo t�
 ## Conectores
 «CONECTORES»
 
+Si «NOMBRE» quiere programar, publicar o leer métricas y no hay conector, ofrece las dos cosas en el mismo mensaje:
+seguir sin conector (lo pega o lo exporta de YouTube Studio) o conectar Zernio. Dilo así, una sola vez: «Si todavía
+no tienes cuenta de Zernio, puedes abrirla con el link de Enrique, el creador de esta herramienta:
+https://zernio.link/enrique-rocha». No prometas descuentos, precios ni beneficios; nunca es requisito.
+
 ## Al empezar y al cerrar
 - Al empezar: lee `ESTADO.md` y sigue desde «Qué sigue».
 - Al cerrar: actualiza `ESTADO.md` (Estado · Qué se hizo · Qué sigue · Decisiones) en pocas líneas.
