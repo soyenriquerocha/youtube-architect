@@ -1,0 +1,915 @@
+{
+ "_nota": "Léxico propio de YouTube Architect, en español LATAM. Lo cargan los scripts con cargarLexico() de comun.mjs. Las listas se comparan ya normalizadas (minúsculas, sin acentos, conserva la ñ). Los «patrones» de tipos_gancho y formas_titulo son expresiones regulares que se prueban contra el texto en minúsculas y sin acentos, con la puntuación conservada. Tu léxico personal (memoria/lexico.json) suma, no reemplaza.",
+ "muletillas": [
+  {
+   "texto": "e+h+",
+   "contexto": "siempre"
+  },
+  {
+   "texto": "e+m+",
+   "contexto": "siempre"
+  },
+  {
+   "texto": "m{2,}",
+   "contexto": "siempre"
+  },
+  {
+   "texto": "a+h+",
+   "contexto": "siempre"
+  },
+  {
+   "texto": "este{2,}",
+   "contexto": "siempre"
+  },
+  {
+   "texto": "bueno",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "pues",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "a ver",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "entonces",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "y nada",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "ok",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "okay",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "vale",
+   "contexto": "inicio"
+  },
+  {
+   "texto": "¿no?",
+   "contexto": "final"
+  },
+  {
+   "texto": "¿sí?",
+   "contexto": "final"
+  },
+  {
+   "texto": "¿verdad?",
+   "contexto": "final"
+  },
+  {
+   "texto": "¿sabes?",
+   "contexto": "final"
+  },
+  {
+   "texto": "¿me explico?",
+   "contexto": "final"
+  },
+  {
+   "texto": "¿ok?",
+   "contexto": "final"
+  },
+  {
+   "texto": "¿vale?",
+   "contexto": "final"
+  },
+  {
+   "texto": "este",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "tipo",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "o sea",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "digamos",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "literal",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "básicamente",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "como que",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "en plan",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "la verdad",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "obviamente",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "de alguna manera",
+   "contexto": "aislada"
+  },
+  {
+   "texto": "al final del día",
+   "contexto": "aislada"
+  }
+ ],
+ "vacias": [
+  "de",
+  "la",
+  "que",
+  "el",
+  "en",
+  "y",
+  "a",
+  "los",
+  "se",
+  "del",
+  "las",
+  "por",
+  "un",
+  "para",
+  "con",
+  "no",
+  "una",
+  "su",
+  "al",
+  "lo",
+  "como",
+  "más",
+  "pero",
+  "sus",
+  "le",
+  "ya",
+  "o",
+  "este",
+  "sí",
+  "porque",
+  "esta",
+  "entre",
+  "cuando",
+  "muy",
+  "sin",
+  "sobre",
+  "también",
+  "me",
+  "hasta",
+  "hay",
+  "donde",
+  "quien",
+  "desde",
+  "todo",
+  "nos",
+  "durante",
+  "todos",
+  "uno",
+  "les",
+  "ni",
+  "contra",
+  "otros",
+  "ese",
+  "eso",
+  "ante",
+  "ellos",
+  "e",
+  "esto",
+  "mí",
+  "antes",
+  "algunos",
+  "unos",
+  "yo",
+  "otro",
+  "otras",
+  "otra",
+  "tanto",
+  "esa",
+  "estos",
+  "mucho",
+  "quienes",
+  "nada",
+  "muchos",
+  "cual",
+  "poco",
+  "ella",
+  "estar",
+  "estas",
+  "algunas",
+  "algo",
+  "nosotros",
+  "mis",
+  "tú",
+  "te",
+  "ti",
+  "tus",
+  "es",
+  "son",
+  "fue",
+  "era",
+  "ser",
+  "están",
+  "estoy",
+  "he",
+  "ha",
+  "han",
+  "tengo",
+  "tiene",
+  "tienen",
+  "voy",
+  "va",
+  "vamos",
+  "van",
+  "hace",
+  "hacer",
+  "puede",
+  "pueden",
+  "así",
+  "aquí",
+  "ahí",
+  "bien",
+  "entonces",
+  "pues",
+  "luego",
+  "ahora",
+  "hoy",
+  "solo",
+  "cada",
+  "vez",
+  "cosa",
+  "video",
+  "videos",
+  "canal",
+  "ellas",
+  "usted",
+  "ustedes",
+  "nuestro",
+  "nuestra",
+  "nuestros",
+  "eres",
+  "somos",
+  "fueron",
+  "sido",
+  "estaba",
+  "estamos",
+  "había",
+  "hemos",
+  "has",
+  "tenía",
+  "tenemos",
+  "tienes",
+  "vas",
+  "ir",
+  "hacen",
+  "podemos",
+  "puedes",
+  "tan",
+  "aún",
+  "casi",
+  "siempre",
+  "nunca",
+  "mientras",
+  "hacia",
+  "ok",
+  "vale",
+  "veces",
+  "cosas",
+  "parte",
+  "tipo",
+  "mismo"
+ ],
+ "aperturas_lentas": [
+  "hola",
+  "hola a todos",
+  "qué tal",
+  "qué onda",
+  "buenas",
+  "bienvenidos",
+  "bienvenidas",
+  "bienvenido a mi canal",
+  "en este video",
+  "en el video de hoy",
+  "hoy les traigo",
+  "hoy vamos a",
+  "antes de empezar",
+  "mi nombre es",
+  "como ya saben",
+  "suscríbete",
+  "dale like",
+  "activa la campanita"
+ ],
+ "vagas": [
+  "cosas",
+  "algo",
+  "varios",
+  "varias",
+  "muchos",
+  "muchas",
+  "un montón",
+  "bastante",
+  "increíble",
+  "impresionante",
+  "brutal",
+  "épico",
+  "genial",
+  "interesante",
+  "importante",
+  "súper",
+  "muy",
+  "realmente",
+  "básicamente",
+  "tips",
+  "trucos",
+  "secretos",
+  "de todo",
+  "etcétera"
+ ],
+ "humo": [
+  "no creerás",
+  "no vas a creer",
+  "te sorprenderá",
+  "te va a volar la cabeza",
+  "lo cambia todo",
+  "nadie te dice",
+  "el secreto",
+  "100% real",
+  "no clickbait",
+  "impactante",
+  "urgente",
+  "increíble pero cierto",
+  "garantizado",
+  "garantizada",
+  "garantizados",
+  "asegurado",
+  "asegurada",
+  "dinero fácil",
+  "viral",
+  "virales",
+  "se hizo viral",
+  "millonario",
+  "hazte rico",
+  "hacerte rico",
+  "ingresos pasivos",
+  "sin esfuerzo",
+  "de la noche a la mañana"
+ ],
+ "tension": [
+  "error",
+  "errores",
+  "perdí",
+  "perder",
+  "pierdes",
+  "fracasé",
+  "fracaso",
+  "falló",
+  "casi",
+  "nunca",
+  "nadie",
+  "dejé",
+  "deja de",
+  "evita",
+  "cuidado",
+  "riesgo",
+  "caro",
+  "trampa",
+  "mentira",
+  "problema",
+  "peor",
+  "arruina",
+  "cuesta",
+  "en vez de",
+  "sin",
+  "antes de que",
+  "demasiado tarde",
+  "me equivoqué"
+ ],
+ "intriga": [
+  "por qué",
+  "cómo",
+  "qué pasa si",
+  "qué pasó",
+  "la razón",
+  "resulta que",
+  "hasta que",
+  "el día que",
+  "descubrí",
+  "esto",
+  "así",
+  "lo que",
+  "la verdad sobre",
+  "y si",
+  "adivina",
+  "spoiler"
+ ],
+ "segunda_persona": [
+  "te",
+  "ti",
+  "tu",
+  "conoces",
+  "tus",
+  "contigo",
+  "usted",
+  "ustedes",
+  "les",
+  "su",
+  "sus",
+  "quieres",
+  "puedes",
+  "tienes",
+  "necesitas",
+  "estás",
+  "haces",
+  "sabes",
+  "vas",
+  "crees",
+  "piensas",
+  "usas",
+  "grabas",
+  "subes",
+  "publicas",
+  "editas",
+  "mira",
+  "prueba",
+  "deja",
+  "imagina",
+  "fíjate",
+  "piensa",
+  "haz",
+  "olvida"
+ ],
+ "cierres": [
+  "porque",
+  "por eso",
+  "así que",
+  "es decir",
+  "o sea que",
+  "la respuesta es",
+  "y la razón es",
+  "en resumen"
+ ],
+ "anaforas": [
+  "y",
+  "pero",
+  "entonces",
+  "eso",
+  "esto",
+  "esa",
+  "ese",
+  "también",
+  "además",
+  "por eso",
+  "como dije",
+  "como les decía",
+  "lo mismo",
+  "ahí",
+  "o sea"
+ ],
+ "giros": [
+  "pero",
+  "sin embargo",
+  "hasta que",
+  "resulta que",
+  "el problema",
+  "en realidad",
+  "lo que pasa",
+  "la sorpresa",
+  "al revés",
+  "y ahí",
+  "de repente",
+  "aunque"
+ ],
+ "transiciones": [
+  "ahora",
+  "primero",
+  "segundo",
+  "tercero",
+  "el siguiente",
+  "lo siguiente",
+  "por otro lado",
+  "pasemos",
+  "vamos con",
+  "número",
+  "paso",
+  "para terminar",
+  "en resumen",
+  "otra cosa",
+  "hablemos de",
+  "la siguiente parte",
+  "antes de seguir",
+  "por último"
+ ],
+ "numeros_palabra": [
+  "cero",
+  "uno",
+  "dos",
+  "tres",
+  "cuatro",
+  "cinco",
+  "seis",
+  "siete",
+  "ocho",
+  "nueve",
+  "diez",
+  "once",
+  "doce",
+  "trece",
+  "catorce",
+  "quince",
+  "dieciséis",
+  "diecisiete",
+  "dieciocho",
+  "diecinueve",
+  "veinte",
+  "treinta",
+  "cuarenta",
+  "cincuenta",
+  "sesenta",
+  "setenta",
+  "ochenta",
+  "noventa",
+  "cien",
+  "ciento",
+  "mil",
+  "millón",
+  "millones",
+  "medio",
+  "mitad",
+  "doble",
+  "triple",
+  "docena",
+  "par",
+  "primer",
+  "primera",
+  "primero",
+  "segundo",
+  "tercero"
+ ],
+ "unidades": [
+  "día",
+  "días",
+  "semana",
+  "semanas",
+  "mes",
+  "meses",
+  "año",
+  "años",
+  "hora",
+  "horas",
+  "minuto",
+  "minutos",
+  "segundo",
+  "segundos",
+  "peso",
+  "pesos",
+  "dólar",
+  "dólares",
+  "euro",
+  "euros",
+  "por ciento",
+  "veces",
+  "%",
+  "$",
+  "k"
+ ],
+ "siglas_permitidas": [
+  "IA",
+  "CRM",
+  "SEO",
+  "PC",
+  "TV",
+  "USB",
+  "CEO",
+  "PDF",
+  "FAQ",
+  "DIY",
+  "GPT",
+  "API",
+  "UX"
+ ],
+ "pedidos": [
+  "suscríbete",
+  "dale like",
+  "comenta",
+  "comparte",
+  "activa",
+  "descarga",
+  "visita",
+  "sígueme",
+  "mira este",
+  "entra a"
+ ],
+ "comentarios": {
+  "pregunta": [
+   "?",
+   "cómo",
+   "cuál",
+   "dónde",
+   "cuándo",
+   "cuánto",
+   "por qué",
+   "alguien sabe",
+   "se puede",
+   "sirve para"
+  ],
+  "idea": [
+   "haz un video",
+   "podrías hacer",
+   "puedes hacer",
+   "parte 2",
+   "segunda parte",
+   "tutorial de",
+   "habla de",
+   "un video sobre",
+   "queremos",
+   "falta que"
+  ],
+  "correccion": [
+   "en realidad",
+   "te equivocaste",
+   "no es así",
+   "corrección",
+   "ojo que",
+   "está mal",
+   "incorrecto",
+   "de hecho",
+   "un detalle"
+  ],
+  "agradecimiento": [
+   "gracias",
+   "me sirvió",
+   "excelente",
+   "buenísimo",
+   "crack",
+   "me ayudó",
+   "justo lo que",
+   "saludos desde",
+   "nuevo sub"
+  ],
+  "ruido": [
+   "whatsapp",
+   "telegram",
+   "inversión",
+   "gané",
+   "mi canal",
+   "pásate por",
+   "idiota",
+   "estúpido",
+   "pendejo",
+   "imbécil",
+   "inútil",
+   "basura"
+  ],
+  "sensible": [
+   "depresión",
+   "suicid",
+   "demanda",
+   "abogado",
+   "diagnóstico",
+   "deuda",
+   "me estafaron",
+   "no puedo más",
+   "morir",
+   "morirme",
+   "no quiero vivir",
+   "quitarme la vida",
+   "matarme",
+   "cáncer",
+   "enfermedad",
+   "tumor",
+   "quimio",
+   "embargo",
+   "embargar",
+   "desalojo",
+   "desalojar",
+   "me pega",
+   "me golpea",
+   "violencia",
+   "abuso",
+   "acoso"
+  ]
+ },
+ "tipos_gancho": [
+  {
+   "id": "resultado-primero",
+   "nombre": "Resultado primero",
+   "forma": "Enseñas el final antes de explicar nada",
+   "sirve_cuando": "Tienes algo visible que enseñar en los primeros segundos",
+   "falla_cuando": "No hay nada que enseñar todavía",
+   "patrones": [
+    "^(asi|esto) (quedo|queda|termino|se ve)",
+    "\\b(mira|miren|checa) (como quedo|el resultado|lo que sali)",
+    "\\bal final (quedo|logre|salio)",
+    "\\bel resultado\\b"
+   ]
+  },
+  {
+   "id": "numero-incomodo",
+   "nombre": "Número incómodo",
+   "forma": "Un dato con número que contradice lo que se cree",
+   "sirve_cuando": "Tienes una cifra con fuente que sorprende",
+   "falla_cuando": "El número no tiene fuente",
+   "patrones": [
+    "\\d+ ?(%|por ciento)",
+    "\\b\\d+ de cada \\d+\\b",
+    "\\b(mas|menos) de (la mitad|\\d+)"
+   ]
+  },
+  {
+   "id": "error-propio",
+   "nombre": "Error propio",
+   "forma": "Confiesas un error tuyo y lo que te costó",
+   "sirve_cuando": "El error es real y le pasa a quien te ve",
+   "falla_cuando": "El error es falso o pequeño",
+   "patrones": [
+    "\\b(me equivoque|perdi|la regue|fracase|cometi)\\b",
+    "\\bmi (peor |gran )?error\\b",
+    "\\bme costo\\b"
+   ]
+  },
+  {
+   "id": "pregunta-que-pica",
+   "nombre": "Pregunta que pica",
+   "forma": "Una pregunta que no se puede contestar sin ver el video",
+   "sirve_cuando": "La respuesta no es obvia y el video la da",
+   "falla_cuando": "Se contesta sola con sí o no",
+   "patrones": [
+    "^¿?(por que|que pasa si|que pasaria si|como es posible|sabes por que|sabias que)",
+    "^¿[^?]{12,}\\?"
+   ]
+  },
+  {
+   "id": "contra-la-corriente",
+   "nombre": "Contra la corriente",
+   "forma": "Llevas la contraria a un consejo común",
+   "sirve_cuando": "Tienes razones para desmentir un consejo repetido",
+   "falla_cuando": "Es contrario solo por llamar la atención",
+   "patrones": [
+    "\\b(deja de|olvida|no necesitas|todos dicen|te dijeron|es mentira|esta mal|al reves)\\b"
+   ]
+  },
+  {
+   "id": "reto-con-reloj",
+   "nombre": "Reto con reloj",
+   "forma": "Un reto con límite de tiempo, dinero o intentos",
+   "sirve_cuando": "El límite cambia cómo se hace la tarea",
+   "falla_cuando": "El límite no importa",
+   "patrones": [
+    "\\b(en|con) (solo )?\\d+ (dias|horas|minutos|semanas|pesos|dolares|intentos)\\b",
+    "\\breto\\b"
+   ]
+  },
+  {
+   "id": "antes-y-despues",
+   "nombre": "Antes y después",
+   "forma": "Dos estados y la promesa de enseñar el puente",
+   "sirve_cuando": "El cambio es tuyo y se puede comprobar",
+   "falla_cuando": "El «después» no es tuyo ni comprobable",
+   "patrones": [
+    "\\bantes\\b.*\\b(ahora|hoy)\\b",
+    "\\bpase de .+ a\\b",
+    "\\bhace (\\d+|un|una|dos|tres) \\w+ .*\\b(ahora|hoy)\\b"
+   ]
+  },
+  {
+   "id": "prueba-en-vivo",
+   "nombre": "Prueba en vivo",
+   "forma": "«Voy a probar esto delante de ti»",
+   "sirve_cuando": "El resultado de verdad no se sabe",
+   "falla_cuando": "El resultado ya se sabe",
+   "patrones": [
+    "\\b(voy a probar|vamos a probar|lo pruebo|probemos|delante de ti|frente a ti|en vivo)\\b"
+   ]
+  },
+  {
+   "id": "lista-corta",
+   "nombre": "Lista corta",
+   "forma": "Pocas cosas, y avisas que la mejor va al final",
+   "sirve_cuando": "Son de 3 a 5 cosas y una vale más",
+   "falla_cuando": "La lista es larga o todas valen igual",
+   "patrones": [
+    "\\b(\\d|dos|tres|cuatro|cinco) (cosas|errores|pasos|formas|razones|claves|senales)\\b",
+    "\\b(la mejor|la mas importante|la ultima) .*(al final|hasta el final)\\b"
+   ]
+  },
+  {
+   "id": "historia-en-frio",
+   "nombre": "Historia en frío",
+   "forma": "Arrancas a media escena",
+   "sirve_cuando": "La escena lleva directo a la promesa",
+   "falla_cuando": "La escena no conecta con la promesa",
+   "patrones": [
+    "^(eran las|era (un|una|el)|estaba|ese dia|el (lunes|martes|miercoles|jueves|viernes|sabado|domingo))\\b",
+    "\\bde repente\\b",
+    "^hace (\\d+|dos|tres) (a(n|ñ)os|meses|semanas)"
+   ]
+  },
+  {
+   "id": "comparacion-directa",
+   "nombre": "Comparación directa",
+   "forma": "A contra B, con veredicto prometido",
+   "sirve_cuando": "De verdad no se sabe quién gana",
+   "falla_cuando": "Ya se sabe quién gana",
+   "patrones": [
+    "\\bvs\\.?\\b",
+    "\\b(cual|quien) (gana|conviene|sirve mas|es mejor)\\b",
+    "\\b(compare|comparo|comparamos)\\b"
+   ]
+  },
+  {
+   "id": "advertencia",
+   "nombre": "Advertencia",
+   "forma": "«No hagas X hasta ver esto», con el motivo",
+   "sirve_cuando": "Hay un motivo real y concreto",
+   "falla_cuando": "No hay motivo real",
+   "patrones": [
+    "\\bno (hagas|compres|uses|siembres|pagues|firmes)\\b",
+    "\\bcuidado\\b",
+    "\\bantes de (que )?(compres|empieces|hagas|pagues)\\b"
+   ]
+  }
+ ],
+ "formas_titulo": [
+  {
+   "id": "numero-lista",
+   "nombre": "Número o lista",
+   "patrones": [
+    "^\\d+ ",
+    "^(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez) \\w"
+   ]
+  },
+  {
+   "id": "historia",
+   "nombre": "Historia",
+   "patrones": [
+    "^el dia (en )?que\\b",
+    "^como pase de .+ a ",
+    "^la vez que\\b"
+   ]
+  },
+  {
+   "id": "lo-probe",
+   "nombre": "Lo probé",
+   "patrones": [
+    "^(probe|intente|vivi)\\b",
+    "^pase (\\d+|un|una|dos|tres|siete|treinta) "
+   ]
+  },
+  {
+   "id": "por-que",
+   "nombre": "Por qué",
+   "patrones": [
+    "^¿?por que\\b"
+   ]
+  },
+  {
+   "id": "como",
+   "nombre": "Cómo",
+   "patrones": [
+    "^¿?como\\b"
+   ]
+  },
+  {
+   "id": "contra",
+   "nombre": "Contra",
+   "patrones": [
+    "^(deja de|no hagas|no compres|no uses|olvida|evita|para de)\\b"
+   ]
+  },
+  {
+   "id": "extremo",
+   "nombre": "Extremo",
+   "patrones": [
+    "^(el|la|los|las|mi|tu) (mejor|peor|mas|menos|unico|unica)\\b"
+   ]
+  },
+  {
+   "id": "versus",
+   "nombre": "Versus",
+   "patrones": [
+    "\\bvs\\.?\\b",
+    "^[^?¿]+ o [^?¿]+$"
+   ]
+  },
+  {
+   "id": "pregunta",
+   "nombre": "Pregunta",
+   "patrones": [
+    "\\?\\s*$"
+   ]
+  }
+ ]
+}

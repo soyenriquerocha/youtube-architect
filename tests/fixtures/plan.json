@@ -1,0 +1,8 @@
+{
+  "piezas": [
+    { "pieza": "Video: mi huerta en la azotea", "tipo": "largo", "dia": "martes", "prioridad": 1 },
+    { "pieza": "Short: el error del riego", "tipo": "short-derivado", "dia": "jueves", "prioridad": 2, "depende_de": "Video: mi huerta en la azotea" },
+    { "pieza": "Short: tierra con composta", "tipo": "short-derivado", "dia": "sabado", "prioridad": 3, "depende_de": "Video: mi huerta en la azotea" },
+    { "pieza": "Encuesta: qué sembramos después", "tipo": "comunidad", "dia": "viernes", "prioridad": 4 }
+  ]
+}

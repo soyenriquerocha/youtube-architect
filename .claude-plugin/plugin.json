@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "youtube-architect",
+  "displayName": "YouTube Architect",
+  "version": "1.0.0",
+  "description": "Te entrevista y arma en tu proyecto tu agente de YouTube: guion, título y miniatura, cortes, capítulos, retención, referentes, shorts, comentarios, plan semanal, SEO y auditoría. Sin scraping; nada se publica sin tu «sí».",
+  "author": {
+    "name": "Enrique Rocha",
+    "url": "https://www.tododeia.com"
+  },
+  "homepage": "https://github.com/soyenriquerocha/youtube-architect",
+  "repository": "https://github.com/soyenriquerocha/youtube-architect",
+  "license": "MIT",
+  "keywords": [
+    "tododeia",
+    "claude-code",
+    "agentes",
+    "youtube",
+    "guion",
+    "retencion",
+    "shorts"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": [
+      "www.googleapis.com"
+    ]
+  }
+}

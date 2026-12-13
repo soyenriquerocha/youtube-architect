@@ -1,0 +1,292 @@
+{
+  "consultado": "2026-11-30",
+  "fuente": "YouTube Data API v3",
+  "unidades": 9,
+  "canales": [
+    {
+      "id": "UCcanalcocina00000000001",
+      "nombre": "Cocina de Barrio (inventado)",
+      "handle": "@cocinadebarrio",
+      "suscriptores": 48000,
+      "videos": [
+        {
+          "id": "vid0001",
+          "titulo": "Cómo afilo mis cuchillos en casa",
+          "publicado": "2026-11-10T12:00:00Z",
+          "duracion_s": 610,
+          "vistas": 4100,
+          "me_gusta": 164,
+          "comentarios": 16
+        },
+        {
+          "id": "vid0002",
+          "titulo": "Probé 7 días cocinar solo con 200 pesos",
+          "publicado": "2026-10-27T12:00:00Z",
+          "duracion_s": 845,
+          "vistas": 19800,
+          "me_gusta": 792,
+          "comentarios": 79
+        },
+        {
+          "id": "vid0003",
+          "titulo": "Arroz rojo que no se bate",
+          "publicado": "2026-10-13T12:00:00Z",
+          "duracion_s": 520,
+          "vistas": 3900,
+          "me_gusta": 156,
+          "comentarios": 16
+        },
+        {
+          "id": "vid0004",
+          "titulo": "Mi despensa básica para el mes",
+          "publicado": "2026-09-29T12:00:00Z",
+          "duracion_s": 700,
+          "vistas": 4400,
+          "me_gusta": 176,
+          "comentarios": 18
+        },
+        {
+          "id": "vid0005",
+          "titulo": "Tortillas de harina paso a paso",
+          "publicado": "2026-09-15T12:00:00Z",
+          "duracion_s": 480,
+          "vistas": 3700,
+          "me_gusta": 148,
+          "comentarios": 15
+        },
+        {
+          "id": "vid0006",
+          "titulo": "3 errores que arruinan tu caldo de pollo",
+          "publicado": "2026-09-01T12:00:00Z",
+          "duracion_s": 760,
+          "vistas": 12600,
+          "me_gusta": 504,
+          "comentarios": 50
+        },
+        {
+          "id": "vid0007",
+          "titulo": "Salsa verde cocida o cruda",
+          "publicado": "2026-08-18T12:00:00Z",
+          "duracion_s": 400,
+          "vistas": 4050,
+          "me_gusta": 162,
+          "comentarios": 16
+        },
+        {
+          "id": "vid0008",
+          "titulo": "Lo que como en una semana de trabajo",
+          "publicado": "2026-08-04T12:00:00Z",
+          "duracion_s": 930,
+          "vistas": 3600,
+          "me_gusta": 144,
+          "comentarios": 14
+        },
+        {
+          "id": "vid0009",
+          "titulo": "Pan de elote sin batidora",
+          "publicado": "2026-07-21T12:00:00Z",
+          "duracion_s": 560,
+          "vistas": 4300,
+          "me_gusta": 172,
+          "comentarios": 17
+        },
+        {
+          "id": "vid0010",
+          "titulo": "Limpieza de la estufa después de freír",
+          "publicado": "2026-07-07T12:00:00Z",
+          "duracion_s": 450,
+          "vistas": 3800,
+          "me_gusta": 152,
+          "comentarios": 15
+        },
+        {
+          "id": "vid0011",
+          "titulo": "Mole rápido para días ocupados",
+          "publicado": "2026-06-23T12:00:00Z",
+          "duracion_s": 1260,
+          "vistas": 4200,
+          "me_gusta": 168,
+          "comentarios": 17
+        },
+        {
+          "id": "vid0012",
+          "titulo": "Agua fresca de pepino y limón",
+          "publicado": "2026-06-09T12:00:00Z",
+          "duracion_s": 300,
+          "vistas": 3950,
+          "me_gusta": 158,
+          "comentarios": 16
+        }
+      ]
+    },
+    {
+      "id": "UCcanalhuerta00000000002",
+      "nombre": "Huerta Chica (inventado)",
+      "handle": "@huertachica",
+      "suscriptores": 3100,
+      "videos": [
+        {
+          "id": "vid0013",
+          "titulo": "Mi primera huerta en el balcón",
+          "publicado": "2026-10-31T12:00:00Z",
+          "duracion_s": 600,
+          "vistas": 900,
+          "me_gusta": 36,
+          "comentarios": 4
+        },
+        {
+          "id": "vid0014",
+          "titulo": "Riego por goteo con botellas",
+          "publicado": "2026-10-01T12:00:00Z",
+          "duracion_s": 540,
+          "vistas": 1200,
+          "me_gusta": 48,
+          "comentarios": 5
+        },
+        {
+          "id": "vid0015",
+          "titulo": "Qué sembrar en invierno",
+          "publicado": "2026-09-01T12:00:00Z",
+          "duracion_s": 720,
+          "vistas": 800,
+          "me_gusta": 32,
+          "comentarios": 3
+        },
+        {
+          "id": "vid0016",
+          "titulo": "Composta en departamento",
+          "publicado": "2026-08-02T12:00:00Z",
+          "duracion_s": 660,
+          "vistas": 1100,
+          "me_gusta": 44,
+          "comentarios": 4
+        },
+        {
+          "id": "vid0017",
+          "titulo": "Tomates en maceta",
+          "publicado": "2026-07-03T12:00:00Z",
+          "duracion_s": 500,
+          "vistas": 950,
+          "me_gusta": 38,
+          "comentarios": 4
+        }
+      ]
+    },
+    {
+      "id": "UCcanalmovil000000000003",
+      "nombre": "Muévete Fácil (inventado)",
+      "handle": "@muevetefacil",
+      "suscriptores": null,
+      "videos": [
+        {
+          "id": "vid0018",
+          "titulo": "Rutina de 10 minutos para la espalda",
+          "publicado": "2026-11-15T12:00:00Z",
+          "duracion_s": 640,
+          "vistas": 2100,
+          "me_gusta": 84,
+          "comentarios": 8
+        },
+        {
+          "id": "vid0019",
+          "titulo": "Estiramiento rápido",
+          "publicado": "2026-11-12T12:00:00Z",
+          "duracion_s": 45,
+          "vistas": 9000,
+          "me_gusta": 360,
+          "comentarios": 36
+        },
+        {
+          "id": "vid0020",
+          "titulo": "Postura frente a la compu",
+          "publicado": "2026-11-08T12:00:00Z",
+          "duracion_s": 120,
+          "vistas": 2600,
+          "me_gusta": 104,
+          "comentarios": 10
+        },
+        {
+          "id": "vid0021",
+          "titulo": "Lo que aprendí en 30 días de yoga",
+          "publicado": "2026-11-27T12:00:00Z",
+          "duracion_s": 820,
+          "vistas": 800,
+          "me_gusta": 32,
+          "comentarios": 3
+        },
+        {
+          "id": "vid0022",
+          "titulo": "Sentadillas bien hechas",
+          "publicado": "2026-10-21T12:00:00Z",
+          "duracion_s": 580,
+          "vistas": 2300,
+          "me_gusta": 92,
+          "comentarios": 9
+        },
+        {
+          "id": "vid0023",
+          "titulo": "Dolor de rodilla al correr",
+          "publicado": "2026-10-06T12:00:00Z",
+          "duracion_s": 900,
+          "vistas": 2500,
+          "me_gusta": 100,
+          "comentarios": 10
+        },
+        {
+          "id": "vid0024",
+          "titulo": "Caminar o correr para empezar",
+          "publicado": "2026-09-21T12:00:00Z",
+          "duracion_s": 750,
+          "vistas": 1900,
+          "me_gusta": 76,
+          "comentarios": 8
+        },
+        {
+          "id": "vid0025",
+          "titulo": "Calentamiento antes de entrenar",
+          "publicado": "2026-09-06T12:00:00Z",
+          "duracion_s": 420,
+          "vistas": 2200,
+          "me_gusta": 88,
+          "comentarios": 9
+        },
+        {
+          "id": "vid0026",
+          "titulo": "Plancha abdominal sin dolor",
+          "publicado": "2026-08-22T12:00:00Z",
+          "duracion_s": 380,
+          "vistas": 2000,
+          "me_gusta": 80,
+          "comentarios": 8
+        },
+        {
+          "id": "vid0027",
+          "titulo": "Cuántos días descansar",
+          "publicado": "2026-08-07T12:00:00Z",
+          "duracion_s": 610,
+          "vistas": 2450,
+          "me_gusta": 98,
+          "comentarios": 10
+        },
+        {
+          "id": "vid0028",
+          "titulo": "Ejercicios con una silla",
+          "publicado": "2026-07-23T12:00:00Z",
+          "duracion_s": 530,
+          "vistas": 2150,
+          "me_gusta": 86,
+          "comentarios": 9
+        },
+        {
+          "id": "vid0029",
+          "titulo": "Movilidad de cadera para principiantes",
+          "publicado": "2026-07-08T12:00:00Z",
+          "duracion_s": 700,
+          "vistas": 2050,
+          "me_gusta": 82,
+          "comentarios": 8
+        }
+      ]
+    }
+  ]
+}

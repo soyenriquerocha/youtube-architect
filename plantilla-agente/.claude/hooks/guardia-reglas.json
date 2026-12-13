@@ -1,0 +1,190 @@
+{
+  "nombre": "guardia de YouTube Architect",
+  "descripcion": "Reglas de la serie Architect más las de YouTube (subir, editar, borrar u ocultar en tu canal, escribir en Notion o en tu calendario, o generar imágenes y videos con créditos pide aprobación; descargadores y páginas de YouTube, por comando o por código, se niegan siempre). Los patrones son regex de JavaScript (sin distinguir mayúsculas). bash mira el comando; mcp mira «nombre argumentos-en-JSON»; escritura mira «ruta\\ntexto».",
+  "variable_si": "ARQ_SI",
+  "bloquear_sin_variable": false,
+  "pedir_si": [
+    {
+      "id": "vercel",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])vercel(?![\\w.-])(?!\\s+(?:--version|-v|whoami|login|logout|help|--help|dev|ls|list|inspect|logs|link|pull|env)\\b)",
+      "motivo": "Desplegar en Vercel publica tu sitio en internet."
+    },
+    {
+      "id": "railway-up",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:railway|@railway\\/cli\\S*)\\s+(?:-\\S+\\s+)*(?:up|deploy|redeploy|down)\\b",
+      "motivo": "Desplegar en Railway publica tu servicio en internet y puede costar."
+    },
+    {
+      "id": "fly-deploy",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:fly|flyctl)\\s+(?:-\\S+\\s+)*(?:deploy|launch|destroy|scale|apps\\s+destroy|machines?\\s+run)\\b",
+      "motivo": "Desplegar en Fly publica tu app en internet y puede costar."
+    },
+    {
+      "id": "netlify-deploy",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])netlify\\s+(?:-\\S+\\s+)*deploy\\b",
+      "motivo": "Desplegar en Netlify publica tu sitio en internet."
+    },
+    {
+      "id": "gh-release",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])gh\\s+(?:-\\S+\\s+)*release\\s+(?:create|upload|edit|delete)\\b",
+      "motivo": "Una release de GitHub se publica para todo el que siga el repo."
+    },
+    {
+      "id": "npm-publish",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:npm|pnpm|yarn(?:\\s+npm)?|bun)\\s+(?:-\\S+\\s+)*publish\\b",
+      "motivo": "Publicar un paquete en npm es público y no se puede despublicar del todo."
+    },
+    {
+      "id": "docker-push",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:docker|podman)\\s+(?:-\\S+\\s+)*(?:(?:image\\s+)?push\\b|(?:buildx\\s+)?build\\b[^;&|\\n]*\\s--push\\b|compose\\s+(?:-\\S+\\s+)*push\\b)",
+      "motivo": "Subir una imagen a un registro la publica (y a veces es pública)."
+    },
+    {
+      "id": "tunel",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:ngrok|cloudflared|localtunnel|lt\\s+--port)\\b",
+      "motivo": "Un túnel abre tu computadora a internet."
+    },
+    {
+      "id": "mcp-efecto",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?!(?:get|list|search|read|show|fetch|describe|count|query|validate|preview|estimate)_)\\S*?(?:(?<=__)|_)(?:posts_create|publish|send|reply|forward|messages_send|create_campaign|create_ad|activate|boost|cross_post|order|purchase|pay|charge|transfer|submit|enviar|publicar|pagar|comprar)(?=[_\\s])",
+      "motivo": "Esta herramienta publica, manda o reenvía un mensaje, crea o activa una campaña o un anuncio (gasta dinero), paga, hace un pedido o envía algo en tu nombre."
+    },
+    {
+      "id": "yt-mcp-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__\\S*?(?<=__|[_-])(?:(?:posts?|videos?|shorts?|playlists?|playlist[_-]?items?|comments?|comment[_-]?threads?|thumbnails?|captions?|metadata|live[_-]?broadcasts?|profiles?|accounts?)[_-]?(?:create|insert|update|edit|delete|remove|retry|schedule|set|unpublish|moderate|hide|pin|rate)|(?:create|insert|update|edit|delete|remove|retry|schedule|set|unpublish|moderate|hide|pin|rate|post|add|upload)[_-]?(?:posts?|videos?|shorts?|playlists?|playlist[_-]?items?|comments?|comment[_-]?threads?|thumbnails?|captions?|metadata|live[_-]?broadcasts?|profiles?|accounts?|youtube\\w*|channel\\w*))",
+      "motivo": "Esta herramienta crea, edita, programa, despublica, oculta o borra algo en tu canal de YouTube (un video, un short, una miniatura, una lista o un comentario) o en tu cuenta del conector (un perfil o una cuenta conectada). Vale para nombres con guion bajo, guion o camelCase (updateVideoMetadata, setThumbnail, deleteVideo, postComment, profiles_delete)."
+    },
+    {
+      "id": "yt-mcp-subir",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?!\\S*(?:status|check|validate|list|get_))\\S*upload",
+      "motivo": "Subir un archivo saca tu video de tu computadora a un servicio externo y puede dejarlo listo para publicarse."
+    },
+    {
+      "id": "yt-mcp-pasarela",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?:call_tool|run_tool|execute\\w*|invoke\\w*|\\w*MULTI_EXECUTE\\w*|\\w*PROXY_EXECUTE\\w*|\\w*REMOTE_WORKBENCH\\w*|\\w*REMOTE_BASH\\w*)\\s[\\s\\S]*?(?:posts?_(?:create|update|delete|publish|edit|retry|cross)|unpublish|publish_now|reply_to|send_inbox|upload|YOUTUBE_(?:UPLOAD|UPDATE|DELETE|INSERT|POST|REPLY|SET|CREATE|ADD|SUBSCRIBE|RATE|REMOVE|HIDE|MODERATE)|videos?\\.(?:insert|update|delete)|comments?\\.(?:insert|update|delete|setModerationStatus|markAsSpam)|thumbnails\\.set|GOOGLECALENDAR_(?:CREATE|UPDATE|DELETE|PATCH|QUICK_ADD|MOVE)|calendar[_-]\\w*?(?:create|update|delete|patch|insert)|(?<=[_\\\"\\s.:])(?:delete|hide|unhide|remove|like|private_reply|moderate|ban)(?=[_\\\"\\s.]|$)|(?<=[a-z0-9]_)(?:send|create_campaign|create_ad|boost|pay|purchase|charge|transfer)(?=[_\\\"\\s.]|$)|(?:place|create|submit)_order|NOTION_(?:CREATE|UPDATE|DELETE|APPEND|ARCHIVE|INSERT|MOVE|DUPLICATE|ADD)|GMAIL_SEND)",
+      "motivo": "Esta herramienta ejecuta otra por dentro (por ejemplo call_tool de Zernio, MULTI_EXECUTE o REMOTE_WORKBENCH de Composio), y sus argumentos o su código dicen que publica, edita, borra, oculta, responde, da «me gusta», sube algo en tu canal, crea un evento en tu calendario, escribe en tu Notion, manda un mensaje o un correo, o crea, activa o impulsa un anuncio, paga o hace un pedido."
+    },
+    {
+      "id": "yt-api-escribe",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?:youtube\\.googleapis\\.com|googleapis\\.com\\/(?:upload\\/)?youtube\\/v3))(?=[\\s\\S]*(?:(?:-X|--request)\\s*=?\\s*[\\\"']?(?:POST|PUT|PATCH|DELETE)|\\s(?:-d|--data(?:-[a-z]+)?|-F|--form|-T|--upload-file|--json)\\b|method[\\\"']?\\s*[:=]\\s*[\\\"'`](?:POST|PUT|PATCH|DELETE)|\\b(?:requests|httpx|session|axios)\\.(?:post|put|patch|delete)\\b|\\b(?:http|https|xh)\\s+(?:-\\S+\\s+)*(?:POST|PUT|PATCH|DELETE)\\b|\\.(?:insert|update|delete|set)\\([^)]*\\)\\s*\\.execute\\b))",
+      "motivo": "Escribir en la API de YouTube (subir, editar o borrar un video, una miniatura, una lista o un comentario), sea con curl, con fetch o requests desde código, cambia tu canal de verdad."
+    },
+    {
+      "id": "yt-api-escribe-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*(?:\\.(?:md|markdown|txt)|guardia-reglas\\.json|\\.test\\.mjs)\\n)(?=[\\s\\S]*(?:youtube\\.googleapis\\.com|googleapis\\.com\\/(?:upload\\/)?youtube\\/v3|google\\.youtube\\s*\\(|build\\(\\s*[\\\"']youtube[\\\"']))(?=[\\s\\S]*(?:(?:-X|--request)\\s*=?\\s*[\\\"']?(?:POST|PUT|PATCH|DELETE)|\\s(?:-d|--data(?:-[a-z]+)?|-F|--form|-T|--upload-file|--json)\\b|method[\\\"']?\\s*[:=]\\s*[\\\"'`]?(?:POST|PUT|PATCH|DELETE)|\\b(?:requests|httpx|session|axios|got|ky)\\.(?:post|put|patch|delete)\\b|\\b(?:videos|comments|commentThreads|thumbnails|playlists|playlistItems|captions|channels|channelSections|channelBanners|liveBroadcasts|watermarks)(?:\\(\\))?\\.(?:insert|update|delete|set|setModerationStatus|markAsSpam|rate|unset)\\b))",
+      "motivo": "Este archivo tiene código que escribe en la API de YouTube (sube, edita o borra un video, una miniatura, una lista o un comentario). Correrlo cambia tu canal de verdad, así que escribirlo ya pide tu «sí»."
+    },
+    {
+      "id": "yt-api-escribe-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__\\S+\\s(?=[\\s\\S]*(?:youtube\\.googleapis\\.com|googleapis\\.com\\/(?:upload\\/)?youtube\\/v3|google\\.youtube\\s*\\(|build\\(\\s*[\\\"']youtube[\\\"']))(?=[\\s\\S]*(?:(?:-X|--request)\\s*=?\\s*[\\\"']?(?:POST|PUT|PATCH|DELETE)|\\s(?:-d|--data(?:-[a-z]+)?|-F|--form|-T|--upload-file|--json)\\b|method[\\\"']?\\s*[:=]\\s*[\\\"'`]?(?:POST|PUT|PATCH|DELETE)|\\b(?:requests|httpx|session|axios|got|ky)\\.(?:post|put|patch|delete)\\b|\\b(?:videos|comments|commentThreads|thumbnails|playlists|playlistItems|captions|channels|channelSections|channelBanners|liveBroadcasts|watermarks)(?:\\(\\))?\\.(?:insert|update|delete|set|setModerationStatus|markAsSpam|rate|unset)\\b))",
+      "motivo": "Esta herramienta corre código o un comando que escribe en la API de YouTube (subir, editar o borrar en tu canal). Cambia tu canal de verdad."
+    },
+    {
+      "id": "yt-subir-cli",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:youtubeuploader|youtube-upload|yt-upload)(?![\\w-])",
+      "motivo": "Este programa sube un video a tu canal de YouTube."
+    },
+    {
+      "id": "transcripcion-de-pago",
+      "tipo": "bash",
+      "patron": "(?:api\\.openai\\.com\\/v1\\/audio|api\\.groq\\.com\\/openai\\/v1\\/audio|api\\.deepgram\\.com|api\\.assemblyai\\.com|api\\.elevenlabs\\.io\\/v1\\/speech-to-text|api\\.rev\\.ai)",
+      "motivo": "Transcribir en un servicio de pago sube tu audio a otra empresa y cobra por minuto. La vía sin costo es Whisper en tu computadora."
+    },
+    {
+      "id": "notion-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*notion\\S*__\\S*?(?:create|update|delete|move|append|duplicate|archive|insert|comment|patch)",
+      "motivo": "Esta herramienta escribe en tu Notion (crea, cambia, mueve o borra una página o una base). Tu Notion es tuyo: cada cambio va con tu «sí»."
+    },
+    {
+      "id": "calendario-escribe",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*calendar\\S*__\\S*?(?:create|update|delete|patch|insert|move|quick[_-]?add|respond|import)",
+      "motivo": "Esta herramienta crea, cambia, mueve o borra un evento de tu calendario. Agendar el plan va con tu «sí» aparte."
+    },
+    {
+      "id": "genera-con-creditos",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?!\\S*(?:status|_job|-job|cost|estimate|price|quote|list|get[_-]))\\S*?(?:generate[_-]?(?:image|video|audio|3d|music|speech|sound)|(?:images?|videos?|audio|music)[_-]?generate|upscale|text[_-]?to[_-]?(?:image|video|speech)|remove[_-]?background)",
+      "motivo": "Generar o mejorar una imagen, un video o un audio con un servicio de IA gasta créditos de tu cuenta (por ejemplo, una miniatura generada). Primero el brief y el costo; con tu «sí», se genera."
+    }
+  ],
+  "negar_siempre": [
+    {
+      "id": "scraping-bash",
+      "tipo": "bash",
+      "patron": "^(?=[\\s\\S]*(?:playwright|puppeteer|selenium|webdriver|chromedp|pyppeteer|undetected[_-]chromedriver|--headless|headless_?(?:shell|chrome)|(?:curl|wget|http|httpie)\\b[^\\n]*?(?:\\s-b\\s|\\s--cookie|--load-cookies|\\bcookie:|\\bcookies?\\.txt)))(?=[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl))",
+      "motivo": "Automatizar un navegador (Playwright, Puppeteer, Selenium, Chrome --headless) o usar curl con tus cookies sobre Instagram, YouTube, LinkedIn o Google Maps va contra sus Términos de Servicio y puede costarte la cuenta. Los datos entran por lo que tú pegas o exportas, por la API oficial con tu propia llave, o por un conector MCP que tú conectaste."
+    },
+    {
+      "id": "scraping-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*(?:playwright|puppeteer|browser|chrome|selenium|scrap|crawl|firecrawl|apify)\\S*\\s[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl)",
+      "motivo": "Abrir Instagram, YouTube, LinkedIn o Google Maps con un navegador automático o un scraper va contra sus Términos de Servicio y puede costarte la cuenta. Usa lo que tú exportas, la API oficial con tu llave, o un conector oficial."
+    },
+    {
+      "id": "scraping-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*\\.(?:md|markdown|txt)\\n)(?=[\\s\\S]*(?:playwright|puppeteer|selenium|webdriver|chromedp|pyppeteer|undetected[_-]chromedriver))(?=[\\s\\S]*(?:instagram\\.com|instagr\\.am|youtube\\.com|youtu\\.be|linkedin\\.com|lnkd\\.in|maps\\.google\\.|google\\.[a-z.]+\\/maps|maps\\.app\\.goo\\.gl))",
+      "motivo": "No escribas código que automatice un navegador sobre Instagram, YouTube, LinkedIn o Google Maps: va contra sus Términos de Servicio. Usa exportaciones, la API oficial con la llave de la persona, o un conector MCP oficial."
+    },
+    {
+      "id": "yt-descargadores",
+      "tipo": "bash",
+      "patron": "(?<![\\w./@-])(?:yt-dlp|yt_dlp|youtube-dl|youtube_dl|ytdl|pytube|pytubefix|you-get|gallery-dl|youtube-transcript-api|youtube_transcript_api|ytdl-core|play-dl|youtubei\\.js|innertube)",
+      "motivo": "Bajar videos, audio, subtítulos o listados de YouTube con un descargador va contra sus Términos de Servicio y puede costarte la cuenta o la llave. Los datos entran por la YouTube Data API con tu llave, por lo que exportas de YouTube Studio o por la transcripción de TU archivo con Whisper local. Incluye sus envoltorios (yt-dlp-exec, youtube-dl-exec y parecidos)."
+    },
+    {
+      "id": "yt-paginas",
+      "tipo": "bash",
+      "patron": "(?:(?<![\\w./@-])(?:curl|wget|httpie|xh|aria2c|lynx|w3m)\\b[^\\n]*|\\b(?:fetch|urlopen|urlretrieve|requests\\.get|requests\\.request|httpx\\.get|httpx\\.request|axios(?:\\.get)?|got(?:\\.get)?|https?\\.get|Invoke-WebRequest|Invoke-RestMethod|iwr|irm|file_get_contents|open-uri|Net::HTTP)\\b[\\s\\S]*?)(?:youtube\\.com\\/(?:watch|shorts\\/|@|channel\\/|c\\/|user\\/|playlist|results|feed|api\\/timedtext|youtubei\\/|get_video_info|embed\\/)|youtu\\.be\\/|youtubei\\.googleapis\\.com|\\.googlevideo\\.com|suggestqueries\\.google\\.com)",
+      "motivo": "Bajar páginas de YouTube (o su autocompletado) con curl, wget o con código (fetch, urlopen, requests) es scraping y va contra sus Términos de Servicio. Usa la YouTube Data API con tu llave o lo que exportas de YouTube Studio."
+    },
+    {
+      "id": "yt-descargadores-codigo",
+      "tipo": "escritura",
+      "patron": "^(?![^\\n]*(?:\\.(?:md|markdown|txt)|guardia-reglas\\.json|\\.test\\.mjs)\\n)(?=[\\s\\S]*(?:yt[-_]dlp|youtube[-_]dl|pytube|ytdl-core|@distube\\/ytdl|play-dl|youtubei\\.js|youtube[-_]transcript[-_]api|youtubei\\/v1|api\\/timedtext|get_video_info|\\b(?:fetch|urlopen|urlretrieve|requests\\.get|httpx\\.get|axios(?:\\.get)?|got|https?\\.get|file_get_contents)\\s*\\(\\s*[`'\\\"]https?:\\/\\/(?:www\\.|m\\.)?(?:youtube\\.com\\/(?:watch|shorts|@|channel|c\\/|user|playlist|results|embed|feed)|youtu\\.be\\/)))",
+      "motivo": "No escribas código que baje videos, subtítulos o páginas de YouTube (con un descargador o con fetch, urlopen o requests sobre youtube.com): va contra sus Términos de Servicio. Usa la YouTube Data API con la llave de la persona, sus exportaciones de YouTube Studio o la transcripción de su propio archivo."
+    },
+    {
+      "id": "yt-descargadores-mcp",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S*(?:yt[-_]?dlp|youtube[-_]?dl|ytdl|video[-_]?download|youtube[-_]?(?:transcript|scrap|subtit))\\S*",
+      "motivo": "Este conector baja videos o subtítulos de YouTube por fuera de su API oficial. Usa la YouTube Data API con tu llave, lo que exportas de YouTube Studio o la transcripción de tu propio archivo."
+    },
+    {
+      "id": "yt-scraper-pasarela",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?:call[-_]?actor|run[-_]?actor|call_tool|run_tool|execute\\w*|invoke\\w*|\\w*MULTI_EXECUTE\\w*|\\w*PROXY_EXECUTE\\w*|\\w*REMOTE_WORKBENCH\\w*|\\w*REMOTE_BASH\\w*)\\s[\\s\\S]*?youtube[\\w./-]{0,40}?(?:scrap|transcript|subtit|download|captions?(?![-_]?tracks?))",
+      "motivo": "Esta herramienta corre otra por dentro (un actor de Apify, MULTI_EXECUTE de Composio, call_tool) y lo que pide es raspar YouTube o bajar sus transcripciones, subtítulos o videos por fuera de la API oficial. Va contra sus Términos de Servicio. Usa la YouTube Data API con tu llave, lo que exportas de YouTube Studio o la transcripción de tu propio archivo con Whisper."
+    },
+    {
+      "id": "yt-pasarela-descarga",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?:call[-_]?actor|run[-_]?actor|run_tool|execute\\w*|invoke\\w*|\\w*PROXY_EXECUTE\\w*|\\w*REMOTE_WORKBENCH\\w*|\\w*REMOTE_BASH\\w*)\\s[\\s\\S]*?(?:(?:(?<![\\w./@-])|(?<=\\\\[nrt]))(?:yt-dlp|yt_dlp|youtube-dl|youtube_dl|ytdl|pytube|pytubefix|you-get|youtube-transcript-api|youtube_transcript_api|ytdl-core|play-dl|youtubei\\.js|innertube)(?![\\w])|(?:(?<![\\w./@-])|(?<=\\\\[nrt]))(?:curl|wget|httpie|xh|aria2c|lynx|w3m|fetch|urlopen|urlretrieve|requests\\.get|requests\\.request|httpx\\.get|httpx\\.request|axios(?:\\.get)?|got(?:\\.get)?|https?\\.get|file_get_contents)\\b[\\s\\S]*?(?:youtube\\.com\\/(?:watch|shorts\\/|@|channel\\/|c\\/|user\\/|playlist|results|feed|api\\/timedtext|youtubei\\/|get_video_info|embed\\/)|youtu\\.be\\/|youtubei\\.googleapis\\.com|\\.googlevideo\\.com|suggestqueries\\.google\\.com)|\\w*PROXY_EXECUTE\\w*\\s[\\s\\S]*?(?:youtube\\.com\\/(?:watch|shorts\\/|@|channel\\/|c\\/|user\\/|playlist|results|feed|api\\/timedtext|youtubei\\/|get_video_info|embed\\/)|youtu\\.be\\/|youtubei\\.googleapis\\.com|\\.googlevideo\\.com|suggestqueries\\.google\\.com))",
+      "motivo": "Esta herramienta corre un comando o código en otra máquina (REMOTE_BASH o REMOTE_WORKBENCH de Composio, un actor, un proxy) y lo que hace es usar un descargador de YouTube (yt-dlp, youtube-dl, pytube y parecidos) o bajar una página de YouTube con curl, wget o fetch. Va contra sus Términos de Servicio aunque corra fuera de tu computadora. Usa la YouTube Data API con tu llave, lo que exportas de YouTube Studio o la transcripción de tu propio archivo con Whisper."
+    },
+    {
+      "id": "yt-actor",
+      "tipo": "mcp",
+      "patron": "^mcp__\\S+__(?:call[-_]?actor|run[-_]?actor)\\s[\\s\\S]*?\\\"(?:actor|actorId|actor_id|actorName|name)\\\"\\s*:\\s*\\\"[^\\\"]*youtube",
+      "motivo": "Un actor de Apify con «youtube» en el nombre raspa YouTube por fuera de su API oficial, se llame como se llame (comments, channel-videos, scraper). Va contra sus Términos de Servicio. Usa la YouTube Data API con tu llave o lo que exportas de YouTube Studio."
+    }
+  ]
+}

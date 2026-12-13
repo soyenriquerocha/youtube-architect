@@ -1,0 +1,27 @@
+{
+  "description": "Guardia de la serie Architect: las llaves no son para Claude (no se leen, no se buscan, no se imprimen), publicar, mandar o gastar pide tu aprobación, y automatizar un navegador sobre Instagram, YouTube, LinkedIn o Google Maps se niega siempre, igual que bajar videos o páginas de YouTube con descargadores. Abrir páginas de YouTube con WebFetch también se niega (scripts/guardia-web.mjs). Las reglas del dominio viven en scripts/guardia-reglas.json.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Read|Grep|Glob|Write|Edit|MultiEdit|NotebookEdit|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/guardia.mjs\"",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/guardia-web.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

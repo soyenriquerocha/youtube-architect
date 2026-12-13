@@ -1,0 +1,2751 @@
+{
+ "text": " Hoy te cuento cómo sembré tomates en el balcón. En este video vas a ver la maceta, la tierra y el riego. Bueno, la maceta tiene que ser honda para que la raíz del tomate crezca. Hay un tipo de tomate que se da mejor en maceta, el tomate cherry. Este… La tierra de la maceta lleva composta y un poco de arena para el drenaje. El riego del tomate es por la mañana, nunca con sol fuerte en las hojas. Si la tierra está seca a dos dedos, toca riego; si está húmeda, esperas. Las hojas amarillas del tomate casi siempre son exceso de riego. Es, tipo, lo más fácil de corregir: menos agua y más sol en la maceta. A las seis semanas la planta de tomate ya tenía flores amarillas. Y a las diez semanas cosechamos los primeros tomates de la maceta. Eso suena raro en un balcón tan chico, ¿no? Pero la maceta, la tierra y el riego correcto hacen casi todo el trabajo. Ahora hablemos de la bicicleta, que también vive en el balcón. La cadena de la bicicleta se ensucia cada semana con el polvo de la calle. La cadena se limpia con un trapo seco y aceite ligero. La cadena se limpia con un trapo seco y aceite ligero de bicicleta. Lo que Lo que más importa en la bicicleta es la presión de las llantas. Con poca presión la llanta se poncha y los frenos trabajan de más. Los frenos de la bicicleta se revisan apretando la palanca con la rueda girando. O sea, si la palanca llega al manubrio, el freno necesita ajuste. El cable del freno se tensa con un tornillo pequeño junto a la palanca. Una vez al mes reviso cadena, llantas y frenos de la bicicleta. Me toma diez minutos y la bicicleta rueda como nueva cada lunes. Si la cadena rechina, aceite; si la llanta está blanda, bomba. Y si el freno no responde, la bicicleta se queda en casa ese día. Por último, el presupuesto del mes para el balcón y la bici. Anoto cada gasto en una hoja de cálculo con tres columnas: fecha, concepto y monto. El presupuesto mensual separa gastos fijos y gastos variables. Los gastos fijos son la composta, el aceite y las cámaras de repuesto. Los gastos variables cambian: una maceta nueva, una herramienta, una salida. Al cierre del mes comparo el presupuesto contra lo que gasté de verdad. Si me pasé del presupuesto, recorto gastos variables el mes siguiente. La hoja de cálculo me muestra en qué mes gasté más y por qué. Con eso el presupuesto deja de ser una adivinanza y se vuelve un hábito. Ahorro poco cada mes, pero el gasto ya no me sorprende al cierre. El presupuesto, la hoja de cálculo y el cierre mensual son todo el sistema. Y eso es todo por hoy, nos vemos en el siguiente.",
+ "language": "es",
+ "segments": [
+  {
+   "id": 0,
+   "start": 0.5,
+   "end": 3.7,
+   "text": " Hoy te cuento cómo sembré tomates en el balcón.",
+   "words": [
+    {
+     "start": 0.5,
+     "end": 0.73,
+     "word": " Hoy"
+    },
+    {
+     "start": 0.77,
+     "end": 0.94,
+     "word": " te"
+    },
+    {
+     "start": 0.97,
+     "end": 1.38,
+     "word": " cuento"
+    },
+    {
+     "start": 1.43,
+     "end": 1.73,
+     "word": " cómo"
+    },
+    {
+     "start": 1.77,
+     "end": 2.18,
+     "word": " sembré"
+    },
+    {
+     "start": 2.23,
+     "end": 2.7,
+     "word": " tomates"
+    },
+    {
+     "start": 2.77,
+     "end": 2.94,
+     "word": " en"
+    },
+    {
+     "start": 2.97,
+     "end": 3.14,
+     "word": " el"
+    },
+    {
+     "start": 3.17,
+     "end": 3.64,
+     "word": " balcón."
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "start": 4,
+   "end": 7.6,
+   "text": " En este video vas a ver la maceta, la tierra y el riego.",
+   "words": [
+    {
+     "start": 4,
+     "end": 4.17,
+     "word": " En"
+    },
+    {
+     "start": 4.19,
+     "end": 4.47,
+     "word": " este"
+    },
+    {
+     "start": 4.51,
+     "end": 4.84,
+     "word": " video"
+    },
+    {
+     "start": 4.88,
+     "end": 5.11,
+     "word": " vas"
+    },
+    {
+     "start": 5.14,
+     "end": 5.25,
+     "word": " a"
+    },
+    {
+     "start": 5.26,
+     "end": 5.49,
+     "word": " ver"
+    },
+    {
+     "start": 5.52,
+     "end": 5.68,
+     "word": " la"
+    },
+    {
+     "start": 5.71,
+     "end": 6.15,
+     "word": " maceta,"
+    },
+    {
+     "start": 6.21,
+     "end": 6.38,
+     "word": " la"
+    },
+    {
+     "start": 6.4,
+     "end": 6.79,
+     "word": " tierra"
+    },
+    {
+     "start": 6.84,
+     "end": 6.95,
+     "word": " y"
+    },
+    {
+     "start": 6.97,
+     "end": 7.14,
+     "word": " el"
+    },
+    {
+     "start": 7.16,
+     "end": 7.55,
+     "word": " riego."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 7.9,
+   "end": 11.9,
+   "text": " Bueno, la maceta tiene que ser honda para que la raíz del tomate crezca.",
+   "words": [
+    {
+     "start": 7.9,
+     "end": 8.24,
+     "word": " Bueno,"
+    },
+    {
+     "start": 8.28,
+     "end": 8.43,
+     "word": " la"
+    },
+    {
+     "start": 8.45,
+     "end": 8.79,
+     "word": " maceta"
+    },
+    {
+     "start": 8.83,
+     "end": 9.12,
+     "word": " tiene"
+    },
+    {
+     "start": 9.16,
+     "end": 9.35,
+     "word": " que"
+    },
+    {
+     "start": 9.38,
+     "end": 9.57,
+     "word": " ser"
+    },
+    {
+     "start": 9.6,
+     "end": 9.89,
+     "word": " honda"
+    },
+    {
+     "start": 9.93,
+     "end": 10.17,
+     "word": " para"
+    },
+    {
+     "start": 10.2,
+     "end": 10.39,
+     "word": " que"
+    },
+    {
+     "start": 10.42,
+     "end": 10.57,
+     "word": " la"
+    },
+    {
+     "start": 10.58,
+     "end": 10.83,
+     "word": " raíz"
+    },
+    {
+     "start": 10.86,
+     "end": 11.05,
+     "word": " del"
+    },
+    {
+     "start": 11.08,
+     "end": 11.42,
+     "word": " tomate"
+    },
+    {
+     "start": 11.46,
+     "end": 11.85,
+     "word": " crezca."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 12.3,
+   "end": 16.3,
+   "text": " Hay un tipo de tomate que se da mejor en maceta, el tomate cherry.",
+   "words": [
+    {
+     "start": 12.3,
+     "end": 12.51,
+     "word": " Hay"
+    },
+    {
+     "start": 12.54,
+     "end": 12.7,
+     "word": " un"
+    },
+    {
+     "start": 12.72,
+     "end": 12.98,
+     "word": " tipo"
+    },
+    {
+     "start": 13.02,
+     "end": 13.17,
+     "word": " de"
+    },
+    {
+     "start": 13.2,
+     "end": 13.56,
+     "word": " tomate"
+    },
+    {
+     "start": 13.61,
+     "end": 13.82,
+     "word": " que"
+    },
+    {
+     "start": 13.85,
+     "end": 14.01,
+     "word": " se"
+    },
+    {
+     "start": 14.03,
+     "end": 14.19,
+     "word": " da"
+    },
+    {
+     "start": 14.21,
+     "end": 14.53,
+     "word": " mejor"
+    },
+    {
+     "start": 14.57,
+     "end": 14.73,
+     "word": " en"
+    },
+    {
+     "start": 14.75,
+     "end": 15.17,
+     "word": " maceta,"
+    },
+    {
+     "start": 15.23,
+     "end": 15.38,
+     "word": " el"
+    },
+    {
+     "start": 15.4,
+     "end": 15.77,
+     "word": " tomate"
+    },
+    {
+     "start": 15.82,
+     "end": 16.24,
+     "word": " cherry."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 18.1,
+   "end": 18.9,
+   "text": " Este…",
+   "words": [
+    {
+     "start": 18.1,
+     "end": 18.8,
+     "word": " Este…"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 19.3,
+   "end": 23.5,
+   "text": " La tierra de la maceta lleva composta y un poco de arena para el drenaje.",
+   "words": [
+    {
+     "start": 19.3,
+     "end": 19.45,
+     "word": " La"
+    },
+    {
+     "start": 19.47,
+     "end": 19.82,
+     "word": " tierra"
+    },
+    {
+     "start": 19.87,
+     "end": 20.02,
+     "word": " de"
+    },
+    {
+     "start": 20.04,
+     "end": 20.19,
+     "word": " la"
+    },
+    {
+     "start": 20.21,
+     "end": 20.56,
+     "word": " maceta"
+    },
+    {
+     "start": 20.61,
+     "end": 20.91,
+     "word": " lleva"
+    },
+    {
+     "start": 20.95,
+     "end": 21.4,
+     "word": " composta"
+    },
+    {
+     "start": 21.46,
+     "end": 21.56,
+     "word": " y"
+    },
+    {
+     "start": 21.57,
+     "end": 21.72,
+     "word": " un"
+    },
+    {
+     "start": 21.74,
+     "end": 21.99,
+     "word": " poco"
+    },
+    {
+     "start": 22.02,
+     "end": 22.17,
+     "word": " de"
+    },
+    {
+     "start": 22.19,
+     "end": 22.49,
+     "word": " arena"
+    },
+    {
+     "start": 22.54,
+     "end": 22.78,
+     "word": " para"
+    },
+    {
+     "start": 22.82,
+     "end": 22.97,
+     "word": " el"
+    },
+    {
+     "start": 22.99,
+     "end": 23.44,
+     "word": " drenaje."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 23.8,
+   "end": 28,
+   "text": " El riego del tomate es por la mañana, nunca con sol fuerte en las hojas.",
+   "words": [
+    {
+     "start": 23.8,
+     "end": 23.95,
+     "word": " El"
+    },
+    {
+     "start": 23.97,
+     "end": 24.28,
+     "word": " riego"
+    },
+    {
+     "start": 24.32,
+     "end": 24.52,
+     "word": " del"
+    },
+    {
+     "start": 24.55,
+     "end": 24.9,
+     "word": " tomate"
+    },
+    {
+     "start": 24.95,
+     "end": 25.1,
+     "word": " es"
+    },
+    {
+     "start": 25.12,
+     "end": 25.33,
+     "word": " por"
+    },
+    {
+     "start": 25.35,
+     "end": 25.51,
+     "word": " la"
+    },
+    {
+     "start": 25.53,
+     "end": 25.93,
+     "word": " mañana,"
+    },
+    {
+     "start": 25.99,
+     "end": 26.29,
+     "word": " nunca"
+    },
+    {
+     "start": 26.33,
+     "end": 26.53,
+     "word": " con"
+    },
+    {
+     "start": 26.56,
+     "end": 26.76,
+     "word": " sol"
+    },
+    {
+     "start": 26.79,
+     "end": 27.15,
+     "word": " fuerte"
+    },
+    {
+     "start": 27.19,
+     "end": 27.35,
+     "word": " en"
+    },
+    {
+     "start": 27.37,
+     "end": 27.57,
+     "word": " las"
+    },
+    {
+     "start": 27.6,
+     "end": 27.95,
+     "word": " hojas."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 28.3,
+   "end": 32.5,
+   "text": " Si la tierra está seca a dos dedos, toca riego; si está húmeda, esperas.",
+   "words": [
+    {
+     "start": 28.3,
+     "end": 28.45,
+     "word": " Si"
+    },
+    {
+     "start": 28.47,
+     "end": 28.62,
+     "word": " la"
+    },
+    {
+     "start": 28.65,
+     "end": 29,
+     "word": " tierra"
+    },
+    {
+     "start": 29.05,
+     "end": 29.3,
+     "word": " está"
+    },
+    {
+     "start": 29.34,
+     "end": 29.59,
+     "word": " seca"
+    },
+    {
+     "start": 29.62,
+     "end": 29.72,
+     "word": " a"
+    },
+    {
+     "start": 29.74,
+     "end": 29.94,
+     "word": " dos"
+    },
+    {
+     "start": 29.97,
+     "end": 30.32,
+     "word": " dedos,"
+    },
+    {
+     "start": 30.37,
+     "end": 30.62,
+     "word": " toca"
+    },
+    {
+     "start": 30.66,
+     "end": 31.01,
+     "word": " riego;"
+    },
+    {
+     "start": 31.06,
+     "end": 31.21,
+     "word": " si"
+    },
+    {
+     "start": 31.23,
+     "end": 31.49,
+     "word": " está"
+    },
+    {
+     "start": 31.52,
+     "end": 31.93,
+     "word": " húmeda,"
+    },
+    {
+     "start": 31.98,
+     "end": 32.44,
+     "word": " esperas."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 32.8,
+   "end": 36.4,
+   "text": " Las hojas amarillas del tomate casi siempre son exceso de riego.",
+   "words": [
+    {
+     "start": 32.8,
+     "end": 32.99,
+     "word": " Las"
+    },
+    {
+     "start": 33.02,
+     "end": 33.31,
+     "word": " hojas"
+    },
+    {
+     "start": 33.35,
+     "end": 33.84,
+     "word": " amarillas"
+    },
+    {
+     "start": 33.91,
+     "end": 34.1,
+     "word": " del"
+    },
+    {
+     "start": 34.13,
+     "end": 34.47,
+     "word": " tomate"
+    },
+    {
+     "start": 34.52,
+     "end": 34.76,
+     "word": " casi"
+    },
+    {
+     "start": 34.79,
+     "end": 35.18,
+     "word": " siempre"
+    },
+    {
+     "start": 35.24,
+     "end": 35.43,
+     "word": " son"
+    },
+    {
+     "start": 35.46,
+     "end": 35.8,
+     "word": " exceso"
+    },
+    {
+     "start": 35.85,
+     "end": 35.99,
+     "word": " de"
+    },
+    {
+     "start": 36.01,
+     "end": 36.35,
+     "word": " riego."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 36.7,
+   "end": 41.14,
+   "text": " Es, tipo, lo más fácil de corregir: menos agua y más sol en la maceta.",
+   "words": [
+    {
+     "start": 36.7,
+     "end": 36.91,
+     "word": " Es,"
+    },
+    {
+     "start": 36.94,
+     "end": 37.25,
+     "word": " tipo,"
+    },
+    {
+     "start": 37.59,
+     "end": 37.75,
+     "word": " lo"
+    },
+    {
+     "start": 37.77,
+     "end": 37.98,
+     "word": " más"
+    },
+    {
+     "start": 38.01,
+     "end": 38.32,
+     "word": " fácil"
+    },
+    {
+     "start": 38.36,
+     "end": 38.52,
+     "word": " de"
+    },
+    {
+     "start": 38.54,
+     "end": 39.06,
+     "word": " corregir:"
+    },
+    {
+     "start": 39.13,
+     "end": 39.44,
+     "word": " menos"
+    },
+    {
+     "start": 39.48,
+     "end": 39.74,
+     "word": " agua"
+    },
+    {
+     "start": 39.78,
+     "end": 39.88,
+     "word": " y"
+    },
+    {
+     "start": 39.9,
+     "end": 40.11,
+     "word": " más"
+    },
+    {
+     "start": 40.14,
+     "end": 40.34,
+     "word": " sol"
+    },
+    {
+     "start": 40.37,
+     "end": 40.53,
+     "word": " en"
+    },
+    {
+     "start": 40.55,
+     "end": 40.71,
+     "word": " la"
+    },
+    {
+     "start": 40.73,
+     "end": 41.14,
+     "word": " maceta."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 41.44,
+   "end": 45.24,
+   "text": " A las seis semanas la planta de tomate ya tenía flores amarillas.",
+   "words": [
+    {
+     "start": 41.44,
+     "end": 41.54,
+     "word": " A"
+    },
+    {
+     "start": 41.56,
+     "end": 41.76,
+     "word": " las"
+    },
+    {
+     "start": 41.79,
+     "end": 42.04,
+     "word": " seis"
+    },
+    {
+     "start": 42.07,
+     "end": 42.48,
+     "word": " semanas"
+    },
+    {
+     "start": 42.53,
+     "end": 42.69,
+     "word": " la"
+    },
+    {
+     "start": 42.71,
+     "end": 43.06,
+     "word": " planta"
+    },
+    {
+     "start": 43.11,
+     "end": 43.26,
+     "word": " de"
+    },
+    {
+     "start": 43.28,
+     "end": 43.64,
+     "word": " tomate"
+    },
+    {
+     "start": 43.69,
+     "end": 43.84,
+     "word": " ya"
+    },
+    {
+     "start": 43.86,
+     "end": 44.16,
+     "word": " tenía"
+    },
+    {
+     "start": 44.2,
+     "end": 44.56,
+     "word": " flores"
+    },
+    {
+     "start": 44.61,
+     "end": 45.16,
+     "word": " amarillas."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 45.54,
+   "end": 49.34,
+   "text": " Y a las diez semanas cosechamos los primeros tomates de la maceta.",
+   "words": [
+    {
+     "start": 45.54,
+     "end": 45.64,
+     "word": " Y"
+    },
+    {
+     "start": 45.65,
+     "end": 45.75,
+     "word": " a"
+    },
+    {
+     "start": 45.77,
+     "end": 45.97,
+     "word": " las"
+    },
+    {
+     "start": 45.99,
+     "end": 46.24,
+     "word": " diez"
+    },
+    {
+     "start": 46.28,
+     "end": 46.68,
+     "word": " semanas"
+    },
+    {
+     "start": 46.73,
+     "end": 47.28,
+     "word": " cosechamos"
+    },
+    {
+     "start": 47.35,
+     "end": 47.55,
+     "word": " los"
+    },
+    {
+     "start": 47.58,
+     "end": 48.03,
+     "word": " primeros"
+    },
+    {
+     "start": 48.09,
+     "end": 48.49,
+     "word": " tomates"
+    },
+    {
+     "start": 48.55,
+     "end": 48.7,
+     "word": " de"
+    },
+    {
+     "start": 48.72,
+     "end": 48.87,
+     "word": " la"
+    },
+    {
+     "start": 48.89,
+     "end": 49.29,
+     "word": " maceta."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 49.64,
+   "end": 52.24,
+   "text": " Eso suena raro en un balcón tan chico, ¿no?",
+   "words": [
+    {
+     "start": 49.64,
+     "end": 49.85,
+     "word": " Eso"
+    },
+    {
+     "start": 49.88,
+     "end": 50.19,
+     "word": " suena"
+    },
+    {
+     "start": 50.23,
+     "end": 50.49,
+     "word": " raro"
+    },
+    {
+     "start": 50.53,
+     "end": 50.68,
+     "word": " en"
+    },
+    {
+     "start": 50.7,
+     "end": 50.86,
+     "word": " un"
+    },
+    {
+     "start": 50.88,
+     "end": 51.24,
+     "word": " balcón"
+    },
+    {
+     "start": 51.29,
+     "end": 51.5,
+     "word": " tan"
+    },
+    {
+     "start": 51.53,
+     "end": 51.89,
+     "word": " chico,"
+    },
+    {
+     "start": 51.94,
+     "end": 52.2,
+     "word": " ¿no?"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 52.54,
+   "end": 56.74,
+   "text": " Pero la maceta, la tierra y el riego correcto hacen casi todo el trabajo.",
+   "words": [
+    {
+     "start": 52.54,
+     "end": 52.79,
+     "word": " Pero"
+    },
+    {
+     "start": 52.82,
+     "end": 52.97,
+     "word": " la"
+    },
+    {
+     "start": 52.99,
+     "end": 53.39,
+     "word": " maceta,"
+    },
+    {
+     "start": 53.45,
+     "end": 53.6,
+     "word": " la"
+    },
+    {
+     "start": 53.62,
+     "end": 53.97,
+     "word": " tierra"
+    },
+    {
+     "start": 54.02,
+     "end": 54.12,
+     "word": " y"
+    },
+    {
+     "start": 54.13,
+     "end": 54.28,
+     "word": " el"
+    },
+    {
+     "start": 54.3,
+     "end": 54.6,
+     "word": " riego"
+    },
+    {
+     "start": 54.64,
+     "end": 55.09,
+     "word": " correcto"
+    },
+    {
+     "start": 55.15,
+     "end": 55.45,
+     "word": " hacen"
+    },
+    {
+     "start": 55.49,
+     "end": 55.74,
+     "word": " casi"
+    },
+    {
+     "start": 55.78,
+     "end": 56.02,
+     "word": " todo"
+    },
+    {
+     "start": 56.06,
+     "end": 56.21,
+     "word": " el"
+    },
+    {
+     "start": 56.23,
+     "end": 56.68,
+     "word": " trabajo."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 57.94,
+   "end": 61.54,
+   "text": " Ahora hablemos de la bicicleta, que también vive en el balcón.",
+   "words": [
+    {
+     "start": 57.94,
+     "end": 58.24,
+     "word": " Ahora"
+    },
+    {
+     "start": 58.28,
+     "end": 58.74,
+     "word": " hablemos"
+    },
+    {
+     "start": 58.8,
+     "end": 58.95,
+     "word": " de"
+    },
+    {
+     "start": 58.97,
+     "end": 59.12,
+     "word": " la"
+    },
+    {
+     "start": 59.14,
+     "end": 59.69,
+     "word": " bicicleta,"
+    },
+    {
+     "start": 59.77,
+     "end": 59.97,
+     "word": " que"
+    },
+    {
+     "start": 60,
+     "end": 60.4,
+     "word": " también"
+    },
+    {
+     "start": 60.45,
+     "end": 60.71,
+     "word": " vive"
+    },
+    {
+     "start": 60.74,
+     "end": 60.89,
+     "word": " en"
+    },
+    {
+     "start": 60.91,
+     "end": 61.06,
+     "word": " el"
+    },
+    {
+     "start": 61.08,
+     "end": 61.49,
+     "word": " balcón."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 61.84,
+   "end": 66.04,
+   "text": " La cadena de la bicicleta se ensucia cada semana con el polvo de la calle.",
+   "words": [
+    {
+     "start": 61.84,
+     "end": 61.99,
+     "word": " La"
+    },
+    {
+     "start": 62.01,
+     "end": 62.35,
+     "word": " cadena"
+    },
+    {
+     "start": 62.4,
+     "end": 62.55,
+     "word": " de"
+    },
+    {
+     "start": 62.57,
+     "end": 62.72,
+     "word": " la"
+    },
+    {
+     "start": 62.74,
+     "end": 63.23,
+     "word": " bicicleta"
+    },
+    {
+     "start": 63.3,
+     "end": 63.44,
+     "word": " se"
+    },
+    {
+     "start": 63.46,
+     "end": 63.86,
+     "word": " ensucia"
+    },
+    {
+     "start": 63.91,
+     "end": 64.16,
+     "word": " cada"
+    },
+    {
+     "start": 64.19,
+     "end": 64.54,
+     "word": " semana"
+    },
+    {
+     "start": 64.58,
+     "end": 64.78,
+     "word": " con"
+    },
+    {
+     "start": 64.81,
+     "end": 64.96,
+     "word": " el"
+    },
+    {
+     "start": 64.98,
+     "end": 65.27,
+     "word": " polvo"
+    },
+    {
+     "start": 65.31,
+     "end": 65.46,
+     "word": " de"
+    },
+    {
+     "start": 65.48,
+     "end": 65.63,
+     "word": " la"
+    },
+    {
+     "start": 65.65,
+     "end": 65.99,
+     "word": " calle."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 66.34,
+   "end": 69.54,
+   "text": " La cadena se limpia con un trapo seco y aceite ligero.",
+   "words": [
+    {
+     "start": 66.34,
+     "end": 66.49,
+     "word": " La"
+    },
+    {
+     "start": 66.51,
+     "end": 66.87,
+     "word": " cadena"
+    },
+    {
+     "start": 66.92,
+     "end": 67.08,
+     "word": " se"
+    },
+    {
+     "start": 67.1,
+     "end": 67.45,
+     "word": " limpia"
+    },
+    {
+     "start": 67.5,
+     "end": 67.71,
+     "word": " con"
+    },
+    {
+     "start": 67.74,
+     "end": 67.89,
+     "word": " un"
+    },
+    {
+     "start": 67.91,
+     "end": 68.22,
+     "word": " trapo"
+    },
+    {
+     "start": 68.26,
+     "end": 68.52,
+     "word": " seco"
+    },
+    {
+     "start": 68.55,
+     "end": 68.65,
+     "word": " y"
+    },
+    {
+     "start": 68.67,
+     "end": 69.03,
+     "word": " aceite"
+    },
+    {
+     "start": 69.07,
+     "end": 69.48,
+     "word": " ligero."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 69.94,
+   "end": 73.54,
+   "text": " La cadena se limpia con un trapo seco y aceite ligero de bicicleta.",
+   "words": [
+    {
+     "start": 69.94,
+     "end": 70.08,
+     "word": " La"
+    },
+    {
+     "start": 70.1,
+     "end": 70.42,
+     "word": " cadena"
+    },
+    {
+     "start": 70.47,
+     "end": 70.61,
+     "word": " se"
+    },
+    {
+     "start": 70.63,
+     "end": 70.95,
+     "word": " limpia"
+    },
+    {
+     "start": 71,
+     "end": 71.19,
+     "word": " con"
+    },
+    {
+     "start": 71.21,
+     "end": 71.35,
+     "word": " un"
+    },
+    {
+     "start": 71.37,
+     "end": 71.65,
+     "word": " trapo"
+    },
+    {
+     "start": 71.69,
+     "end": 71.92,
+     "word": " seco"
+    },
+    {
+     "start": 71.95,
+     "end": 72.04,
+     "word": " y"
+    },
+    {
+     "start": 72.06,
+     "end": 72.38,
+     "word": " aceite"
+    },
+    {
+     "start": 72.43,
+     "end": 72.75,
+     "word": " ligero"
+    },
+    {
+     "start": 72.8,
+     "end": 72.94,
+     "word": " de"
+    },
+    {
+     "start": 72.96,
+     "end": 73.47,
+     "word": " bicicleta."
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 73.84,
+   "end": 74.44,
+   "text": " Lo que",
+   "words": [
+    {
+     "start": 73.84,
+     "end": 74.07,
+     "word": " Lo"
+    },
+    {
+     "start": 74.1,
+     "end": 74.4,
+     "word": " que"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 74.74,
+   "end": 78.54,
+   "text": " Lo que más importa en la bicicleta es la presión de las llantas.",
+   "words": [
+    {
+     "start": 74.74,
+     "end": 74.89,
+     "word": " Lo"
+    },
+    {
+     "start": 74.92,
+     "end": 75.12,
+     "word": " que"
+    },
+    {
+     "start": 75.15,
+     "end": 75.36,
+     "word": " más"
+    },
+    {
+     "start": 75.38,
+     "end": 75.79,
+     "word": " importa"
+    },
+    {
+     "start": 75.85,
+     "end": 76.01,
+     "word": " en"
+    },
+    {
+     "start": 76.03,
+     "end": 76.18,
+     "word": " la"
+    },
+    {
+     "start": 76.2,
+     "end": 76.72,
+     "word": " bicicleta"
+    },
+    {
+     "start": 76.79,
+     "end": 76.94,
+     "word": " es"
+    },
+    {
+     "start": 76.96,
+     "end": 77.12,
+     "word": " la"
+    },
+    {
+     "start": 77.14,
+     "end": 77.55,
+     "word": " presión"
+    },
+    {
+     "start": 77.6,
+     "end": 77.76,
+     "word": " de"
+    },
+    {
+     "start": 77.78,
+     "end": 77.99,
+     "word": " las"
+    },
+    {
+     "start": 78.01,
+     "end": 78.48,
+     "word": " llantas."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 78.84,
+   "end": 82.64,
+   "text": " Con poca presión la llanta se poncha y los frenos trabajan de más.",
+   "words": [
+    {
+     "start": 78.84,
+     "end": 79.04,
+     "word": " Con"
+    },
+    {
+     "start": 79.07,
+     "end": 79.32,
+     "word": " poca"
+    },
+    {
+     "start": 79.35,
+     "end": 79.75,
+     "word": " presión"
+    },
+    {
+     "start": 79.8,
+     "end": 79.95,
+     "word": " la"
+    },
+    {
+     "start": 79.97,
+     "end": 80.32,
+     "word": " llanta"
+    },
+    {
+     "start": 80.37,
+     "end": 80.52,
+     "word": " se"
+    },
+    {
+     "start": 80.54,
+     "end": 80.89,
+     "word": " poncha"
+    },
+    {
+     "start": 80.94,
+     "end": 81.04,
+     "word": " y"
+    },
+    {
+     "start": 81.05,
+     "end": 81.25,
+     "word": " los"
+    },
+    {
+     "start": 81.28,
+     "end": 81.63,
+     "word": " frenos"
+    },
+    {
+     "start": 81.68,
+     "end": 82.13,
+     "word": " trabajan"
+    },
+    {
+     "start": 82.19,
+     "end": 82.34,
+     "word": " de"
+    },
+    {
+     "start": 82.36,
+     "end": 82.61,
+     "word": " más."
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "start": 82.94,
+   "end": 87.34,
+   "text": " Los frenos de la bicicleta se revisan apretando la palanca con la rueda girando.",
+   "words": [
+    {
+     "start": 82.94,
+     "end": 83.13,
+     "word": " Los"
+    },
+    {
+     "start": 83.16,
+     "end": 83.49,
+     "word": " frenos"
+    },
+    {
+     "start": 83.54,
+     "end": 83.68,
+     "word": " de"
+    },
+    {
+     "start": 83.7,
+     "end": 83.84,
+     "word": " la"
+    },
+    {
+     "start": 83.86,
+     "end": 84.34,
+     "word": " bicicleta"
+    },
+    {
+     "start": 84.41,
+     "end": 84.55,
+     "word": " se"
+    },
+    {
+     "start": 84.57,
+     "end": 84.95,
+     "word": " revisan"
+    },
+    {
+     "start": 85,
+     "end": 85.48,
+     "word": " apretando"
+    },
+    {
+     "start": 85.55,
+     "end": 85.69,
+     "word": " la"
+    },
+    {
+     "start": 85.71,
+     "end": 86.09,
+     "word": " palanca"
+    },
+    {
+     "start": 86.14,
+     "end": 86.34,
+     "word": " con"
+    },
+    {
+     "start": 86.36,
+     "end": 86.51,
+     "word": " la"
+    },
+    {
+     "start": 86.53,
+     "end": 86.81,
+     "word": " rueda"
+    },
+    {
+     "start": 86.85,
+     "end": 87.28,
+     "word": " girando."
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "start": 87.64,
+   "end": 91.44,
+   "text": " O sea, si la palanca llega al manubrio, el freno necesita ajuste.",
+   "words": [
+    {
+     "start": 87.64,
+     "end": 87.74,
+     "word": " O"
+    },
+    {
+     "start": 87.76,
+     "end": 88.01,
+     "word": " sea,"
+    },
+    {
+     "start": 88.04,
+     "end": 88.2,
+     "word": " si"
+    },
+    {
+     "start": 88.22,
+     "end": 88.37,
+     "word": " la"
+    },
+    {
+     "start": 88.39,
+     "end": 88.79,
+     "word": " palanca"
+    },
+    {
+     "start": 88.85,
+     "end": 89.15,
+     "word": " llega"
+    },
+    {
+     "start": 89.19,
+     "end": 89.35,
+     "word": " al"
+    },
+    {
+     "start": 89.37,
+     "end": 89.87,
+     "word": " manubrio,"
+    },
+    {
+     "start": 89.94,
+     "end": 90.1,
+     "word": " el"
+    },
+    {
+     "start": 90.12,
+     "end": 90.42,
+     "word": " freno"
+    },
+    {
+     "start": 90.46,
+     "end": 90.92,
+     "word": " necesita"
+    },
+    {
+     "start": 90.98,
+     "end": 91.38,
+     "word": " ajuste."
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "start": 91.74,
+   "end": 95.74,
+   "text": " El cable del freno se tensa con un tornillo pequeño junto a la palanca.",
+   "words": [
+    {
+     "start": 91.74,
+     "end": 91.89,
+     "word": " El"
+    },
+    {
+     "start": 91.91,
+     "end": 92.2,
+     "word": " cable"
+    },
+    {
+     "start": 92.24,
+     "end": 92.44,
+     "word": " del"
+    },
+    {
+     "start": 92.46,
+     "end": 92.76,
+     "word": " freno"
+    },
+    {
+     "start": 92.8,
+     "end": 92.94,
+     "word": " se"
+    },
+    {
+     "start": 92.96,
+     "end": 93.26,
+     "word": " tensa"
+    },
+    {
+     "start": 93.3,
+     "end": 93.49,
+     "word": " con"
+    },
+    {
+     "start": 93.52,
+     "end": 93.66,
+     "word": " un"
+    },
+    {
+     "start": 93.68,
+     "end": 94.12,
+     "word": " tornillo"
+    },
+    {
+     "start": 94.18,
+     "end": 94.58,
+     "word": " pequeño"
+    },
+    {
+     "start": 94.63,
+     "end": 94.92,
+     "word": " junto"
+    },
+    {
+     "start": 94.96,
+     "end": 95.06,
+     "word": " a"
+    },
+    {
+     "start": 95.07,
+     "end": 95.22,
+     "word": " la"
+    },
+    {
+     "start": 95.24,
+     "end": 95.68,
+     "word": " palanca."
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "start": 96.04,
+   "end": 99.64,
+   "text": " Una vez al mes reviso cadena, llantas y frenos de la bicicleta.",
+   "words": [
+    {
+     "start": 96.04,
+     "end": 96.24,
+     "word": " Una"
+    },
+    {
+     "start": 96.26,
+     "end": 96.46,
+     "word": " vez"
+    },
+    {
+     "start": 96.49,
+     "end": 96.64,
+     "word": " al"
+    },
+    {
+     "start": 96.66,
+     "end": 96.86,
+     "word": " mes"
+    },
+    {
+     "start": 96.88,
+     "end": 97.23,
+     "word": " reviso"
+    },
+    {
+     "start": 97.28,
+     "end": 97.67,
+     "word": " cadena,"
+    },
+    {
+     "start": 97.73,
+     "end": 98.12,
+     "word": " llantas"
+    },
+    {
+     "start": 98.18,
+     "end": 98.28,
+     "word": " y"
+    },
+    {
+     "start": 98.29,
+     "end": 98.64,
+     "word": " frenos"
+    },
+    {
+     "start": 98.68,
+     "end": 98.83,
+     "word": " de"
+    },
+    {
+     "start": 98.85,
+     "end": 99,
+     "word": " la"
+    },
+    {
+     "start": 99.02,
+     "end": 99.57,
+     "word": " bicicleta."
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "start": 99.94,
+   "end": 103.54,
+   "text": " Me toma diez minutos y la bicicleta rueda como nueva cada lunes.",
+   "words": [
+    {
+     "start": 99.94,
+     "end": 100.09,
+     "word": " Me"
+    },
+    {
+     "start": 100.11,
+     "end": 100.35,
+     "word": " toma"
+    },
+    {
+     "start": 100.38,
+     "end": 100.63,
+     "word": " diez"
+    },
+    {
+     "start": 100.66,
+     "end": 101.05,
+     "word": " minutos"
+    },
+    {
+     "start": 101.1,
+     "end": 101.2,
+     "word": " y"
+    },
+    {
+     "start": 101.21,
+     "end": 101.36,
+     "word": " la"
+    },
+    {
+     "start": 101.38,
+     "end": 101.87,
+     "word": " bicicleta"
+    },
+    {
+     "start": 101.93,
+     "end": 102.23,
+     "word": " rueda"
+    },
+    {
+     "start": 102.27,
+     "end": 102.51,
+     "word": " como"
+    },
+    {
+     "start": 102.54,
+     "end": 102.84,
+     "word": " nueva"
+    },
+    {
+     "start": 102.88,
+     "end": 103.12,
+     "word": " cada"
+    },
+    {
+     "start": 103.15,
+     "end": 103.49,
+     "word": " lunes."
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "start": 103.84,
+   "end": 107.44,
+   "text": " Si la cadena rechina, aceite; si la llanta está blanda, bomba.",
+   "words": [
+    {
+     "start": 103.84,
+     "end": 103.99,
+     "word": " Si"
+    },
+    {
+     "start": 104.01,
+     "end": 104.16,
+     "word": " la"
+    },
+    {
+     "start": 104.18,
+     "end": 104.53,
+     "word": " cadena"
+    },
+    {
+     "start": 104.58,
+     "end": 105.04,
+     "word": " rechina,"
+    },
+    {
+     "start": 105.1,
+     "end": 105.5,
+     "word": " aceite;"
+    },
+    {
+     "start": 105.55,
+     "end": 105.71,
+     "word": " si"
+    },
+    {
+     "start": 105.73,
+     "end": 105.88,
+     "word": " la"
+    },
+    {
+     "start": 105.9,
+     "end": 106.25,
+     "word": " llanta"
+    },
+    {
+     "start": 106.3,
+     "end": 106.55,
+     "word": " está"
+    },
+    {
+     "start": 106.58,
+     "end": 106.99,
+     "word": " blanda,"
+    },
+    {
+     "start": 107.04,
+     "end": 107.39,
+     "word": " bomba."
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "start": 107.74,
+   "end": 111.54,
+   "text": " Y si el freno no responde, la bicicleta se queda en casa ese día.",
+   "words": [
+    {
+     "start": 107.74,
+     "end": 107.84,
+     "word": " Y"
+    },
+    {
+     "start": 107.86,
+     "end": 108.01,
+     "word": " si"
+    },
+    {
+     "start": 108.03,
+     "end": 108.18,
+     "word": " el"
+    },
+    {
+     "start": 108.2,
+     "end": 108.5,
+     "word": " freno"
+    },
+    {
+     "start": 108.55,
+     "end": 108.7,
+     "word": " no"
+    },
+    {
+     "start": 108.72,
+     "end": 109.23,
+     "word": " responde,"
+    },
+    {
+     "start": 109.29,
+     "end": 109.45,
+     "word": " la"
+    },
+    {
+     "start": 109.47,
+     "end": 109.97,
+     "word": " bicicleta"
+    },
+    {
+     "start": 110.04,
+     "end": 110.2,
+     "word": " se"
+    },
+    {
+     "start": 110.22,
+     "end": 110.52,
+     "word": " queda"
+    },
+    {
+     "start": 110.56,
+     "end": 110.71,
+     "word": " en"
+    },
+    {
+     "start": 110.73,
+     "end": 110.99,
+     "word": " casa"
+    },
+    {
+     "start": 111.02,
+     "end": 111.22,
+     "word": " ese"
+    },
+    {
+     "start": 111.25,
+     "end": 111.51,
+     "word": " día."
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "start": 112.84,
+   "end": 116.44,
+   "text": " Por último, el presupuesto del mes para el balcón y la bici.",
+   "words": [
+    {
+     "start": 112.84,
+     "end": 113.05,
+     "word": " Por"
+    },
+    {
+     "start": 113.08,
+     "end": 113.49,
+     "word": " último,"
+    },
+    {
+     "start": 113.55,
+     "end": 113.7,
+     "word": " el"
+    },
+    {
+     "start": 113.73,
+     "end": 114.35,
+     "word": " presupuesto"
+    },
+    {
+     "start": 114.43,
+     "end": 114.64,
+     "word": " del"
+    },
+    {
+     "start": 114.67,
+     "end": 114.88,
+     "word": " mes"
+    },
+    {
+     "start": 114.91,
+     "end": 115.17,
+     "word": " para"
+    },
+    {
+     "start": 115.2,
+     "end": 115.36,
+     "word": " el"
+    },
+    {
+     "start": 115.38,
+     "end": 115.74,
+     "word": " balcón"
+    },
+    {
+     "start": 115.79,
+     "end": 115.89,
+     "word": " y"
+    },
+    {
+     "start": 115.91,
+     "end": 116.06,
+     "word": " la"
+    },
+    {
+     "start": 116.09,
+     "end": 116.4,
+     "word": " bici."
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "start": 116.74,
+   "end": 121.34,
+   "text": " Anoto cada gasto en una hoja de cálculo con tres columnas: fecha, concepto y monto.",
+   "words": [
+    {
+     "start": 116.74,
+     "end": 117.03,
+     "word": " Anoto"
+    },
+    {
+     "start": 117.07,
+     "end": 117.31,
+     "word": " cada"
+    },
+    {
+     "start": 117.34,
+     "end": 117.63,
+     "word": " gasto"
+    },
+    {
+     "start": 117.67,
+     "end": 117.82,
+     "word": " en"
+    },
+    {
+     "start": 117.84,
+     "end": 118.03,
+     "word": " una"
+    },
+    {
+     "start": 118.05,
+     "end": 118.3,
+     "word": " hoja"
+    },
+    {
+     "start": 118.33,
+     "end": 118.47,
+     "word": " de"
+    },
+    {
+     "start": 118.49,
+     "end": 118.88,
+     "word": " cálculo"
+    },
+    {
+     "start": 118.93,
+     "end": 119.12,
+     "word": " con"
+    },
+    {
+     "start": 119.15,
+     "end": 119.39,
+     "word": " tres"
+    },
+    {
+     "start": 119.42,
+     "end": 119.91,
+     "word": " columnas:"
+    },
+    {
+     "start": 119.97,
+     "end": 120.31,
+     "word": " fecha,"
+    },
+    {
+     "start": 120.35,
+     "end": 120.79,
+     "word": " concepto"
+    },
+    {
+     "start": 120.85,
+     "end": 120.94,
+     "word": " y"
+    },
+    {
+     "start": 120.96,
+     "end": 121.29,
+     "word": " monto."
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "start": 121.64,
+   "end": 125.24,
+   "text": " El presupuesto mensual separa gastos fijos y gastos variables.",
+   "words": [
+    {
+     "start": 121.64,
+     "end": 121.79,
+     "word": " El"
+    },
+    {
+     "start": 121.81,
+     "end": 122.41,
+     "word": " presupuesto"
+    },
+    {
+     "start": 122.5,
+     "end": 122.9,
+     "word": " mensual"
+    },
+    {
+     "start": 122.95,
+     "end": 123.31,
+     "word": " separa"
+    },
+    {
+     "start": 123.35,
+     "end": 123.71,
+     "word": " gastos"
+    },
+    {
+     "start": 123.75,
+     "end": 124.06,
+     "word": " fijos"
+    },
+    {
+     "start": 124.1,
+     "end": 124.2,
+     "word": " y"
+    },
+    {
+     "start": 124.21,
+     "end": 124.56,
+     "word": " gastos"
+    },
+    {
+     "start": 124.61,
+     "end": 125.16,
+     "word": " variables."
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "start": 125.54,
+   "end": 129.54,
+   "text": " Los gastos fijos son la composta, el aceite y las cámaras de repuesto.",
+   "words": [
+    {
+     "start": 125.54,
+     "end": 125.74,
+     "word": " Los"
+    },
+    {
+     "start": 125.77,
+     "end": 126.11,
+     "word": " gastos"
+    },
+    {
+     "start": 126.16,
+     "end": 126.46,
+     "word": " fijos"
+    },
+    {
+     "start": 126.5,
+     "end": 126.7,
+     "word": " son"
+    },
+    {
+     "start": 126.72,
+     "end": 126.87,
+     "word": " la"
+    },
+    {
+     "start": 126.89,
+     "end": 127.39,
+     "word": " composta,"
+    },
+    {
+     "start": 127.46,
+     "end": 127.6,
+     "word": " el"
+    },
+    {
+     "start": 127.62,
+     "end": 127.97,
+     "word": " aceite"
+    },
+    {
+     "start": 128.02,
+     "end": 128.12,
+     "word": " y"
+    },
+    {
+     "start": 128.13,
+     "end": 128.33,
+     "word": " las"
+    },
+    {
+     "start": 128.36,
+     "end": 128.75,
+     "word": " cámaras"
+    },
+    {
+     "start": 128.81,
+     "end": 128.96,
+     "word": " de"
+    },
+    {
+     "start": 128.98,
+     "end": 129.47,
+     "word": " repuesto."
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "start": 129.84,
+   "end": 134.04,
+   "text": " Los gastos variables cambian: una maceta nueva, una herramienta, una salida.",
+   "words": [
+    {
+     "start": 129.84,
+     "end": 130.03,
+     "word": " Los"
+    },
+    {
+     "start": 130.06,
+     "end": 130.39,
+     "word": " gastos"
+    },
+    {
+     "start": 130.44,
+     "end": 130.92,
+     "word": " variables"
+    },
+    {
+     "start": 130.99,
+     "end": 131.42,
+     "word": " cambian:"
+    },
+    {
+     "start": 131.48,
+     "end": 131.67,
+     "word": " una"
+    },
+    {
+     "start": 131.69,
+     "end": 132.03,
+     "word": " maceta"
+    },
+    {
+     "start": 132.08,
+     "end": 132.41,
+     "word": " nueva,"
+    },
+    {
+     "start": 132.46,
+     "end": 132.65,
+     "word": " una"
+    },
+    {
+     "start": 132.68,
+     "end": 133.3,
+     "word": " herramienta,"
+    },
+    {
+     "start": 133.39,
+     "end": 133.58,
+     "word": " una"
+    },
+    {
+     "start": 133.6,
+     "end": 133.99,
+     "word": " salida."
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "start": 134.34,
+   "end": 138.34,
+   "text": " Al cierre del mes comparo el presupuesto contra lo que gasté de verdad.",
+   "words": [
+    {
+     "start": 134.34,
+     "end": 134.49,
+     "word": " Al"
+    },
+    {
+     "start": 134.51,
+     "end": 134.85,
+     "word": " cierre"
+    },
+    {
+     "start": 134.9,
+     "end": 135.09,
+     "word": " del"
+    },
+    {
+     "start": 135.12,
+     "end": 135.31,
+     "word": " mes"
+    },
+    {
+     "start": 135.34,
+     "end": 135.73,
+     "word": " comparo"
+    },
+    {
+     "start": 135.78,
+     "end": 135.93,
+     "word": " el"
+    },
+    {
+     "start": 135.95,
+     "end": 136.54,
+     "word": " presupuesto"
+    },
+    {
+     "start": 136.62,
+     "end": 136.96,
+     "word": " contra"
+    },
+    {
+     "start": 137.01,
+     "end": 137.15,
+     "word": " lo"
+    },
+    {
+     "start": 137.17,
+     "end": 137.37,
+     "word": " que"
+    },
+    {
+     "start": 137.4,
+     "end": 137.69,
+     "word": " gasté"
+    },
+    {
+     "start": 137.73,
+     "end": 137.88,
+     "word": " de"
+    },
+    {
+     "start": 137.9,
+     "end": 138.29,
+     "word": " verdad."
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "start": 138.64,
+   "end": 142.44,
+   "text": " Si me pasé del presupuesto, recorto gastos variables el mes siguiente.",
+   "words": [
+    {
+     "start": 138.64,
+     "end": 138.78,
+     "word": " Si"
+    },
+    {
+     "start": 138.8,
+     "end": 138.94,
+     "word": " me"
+    },
+    {
+     "start": 138.96,
+     "end": 139.2,
+     "word": " pasé"
+    },
+    {
+     "start": 139.23,
+     "end": 139.42,
+     "word": " del"
+    },
+    {
+     "start": 139.44,
+     "end": 140.06,
+     "word": " presupuesto,"
+    },
+    {
+     "start": 140.14,
+     "end": 140.52,
+     "word": " recorto"
+    },
+    {
+     "start": 140.57,
+     "end": 140.9,
+     "word": " gastos"
+    },
+    {
+     "start": 140.94,
+     "end": 141.41,
+     "word": " variables"
+    },
+    {
+     "start": 141.48,
+     "end": 141.62,
+     "word": " el"
+    },
+    {
+     "start": 141.64,
+     "end": 141.83,
+     "word": " mes"
+    },
+    {
+     "start": 141.85,
+     "end": 142.37,
+     "word": " siguiente."
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "start": 142.74,
+   "end": 146.34,
+   "text": " La hoja de cálculo me muestra en qué mes gasté más y por qué.",
+   "words": [
+    {
+     "start": 142.74,
+     "end": 142.89,
+     "word": " La"
+    },
+    {
+     "start": 142.91,
+     "end": 143.17,
+     "word": " hoja"
+    },
+    {
+     "start": 143.2,
+     "end": 143.36,
+     "word": " de"
+    },
+    {
+     "start": 143.38,
+     "end": 143.79,
+     "word": " cálculo"
+    },
+    {
+     "start": 143.84,
+     "end": 144,
+     "word": " me"
+    },
+    {
+     "start": 144.02,
+     "end": 144.43,
+     "word": " muestra"
+    },
+    {
+     "start": 144.48,
+     "end": 144.64,
+     "word": " en"
+    },
+    {
+     "start": 144.66,
+     "end": 144.86,
+     "word": " qué"
+    },
+    {
+     "start": 144.89,
+     "end": 145.09,
+     "word": " mes"
+    },
+    {
+     "start": 145.12,
+     "end": 145.43,
+     "word": " gasté"
+    },
+    {
+     "start": 145.47,
+     "end": 145.67,
+     "word": " más"
+    },
+    {
+     "start": 145.7,
+     "end": 145.8,
+     "word": " y"
+    },
+    {
+     "start": 145.82,
+     "end": 146.02,
+     "word": " por"
+    },
+    {
+     "start": 146.05,
+     "end": 146.31,
+     "word": " qué."
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "start": 146.64,
+   "end": 150.64,
+   "text": " Con eso el presupuesto deja de ser una adivinanza y se vuelve un hábito.",
+   "words": [
+    {
+     "start": 146.64,
+     "end": 146.83,
+     "word": " Con"
+    },
+    {
+     "start": 146.86,
+     "end": 147.05,
+     "word": " eso"
+    },
+    {
+     "start": 147.08,
+     "end": 147.22,
+     "word": " el"
+    },
+    {
+     "start": 147.24,
+     "end": 147.82,
+     "word": " presupuesto"
+    },
+    {
+     "start": 147.9,
+     "end": 148.14,
+     "word": " deja"
+    },
+    {
+     "start": 148.17,
+     "end": 148.32,
+     "word": " de"
+    },
+    {
+     "start": 148.34,
+     "end": 148.53,
+     "word": " ser"
+    },
+    {
+     "start": 148.56,
+     "end": 148.75,
+     "word": " una"
+    },
+    {
+     "start": 148.78,
+     "end": 149.31,
+     "word": " adivinanza"
+    },
+    {
+     "start": 149.38,
+     "end": 149.48,
+     "word": " y"
+    },
+    {
+     "start": 149.49,
+     "end": 149.63,
+     "word": " se"
+    },
+    {
+     "start": 149.65,
+     "end": 149.99,
+     "word": " vuelve"
+    },
+    {
+     "start": 150.04,
+     "end": 150.18,
+     "word": " un"
+    },
+    {
+     "start": 150.2,
+     "end": 150.59,
+     "word": " hábito."
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "start": 150.94,
+   "end": 154.74,
+   "text": " Ahorro poco cada mes, pero el gasto ya no me sorprende al cierre.",
+   "words": [
+    {
+     "start": 150.94,
+     "end": 151.29,
+     "word": " Ahorro"
+    },
+    {
+     "start": 151.34,
+     "end": 151.6,
+     "word": " poco"
+    },
+    {
+     "start": 151.63,
+     "end": 151.88,
+     "word": " cada"
+    },
+    {
+     "start": 151.92,
+     "end": 152.17,
+     "word": " mes,"
+    },
+    {
+     "start": 152.21,
+     "end": 152.46,
+     "word": " pero"
+    },
+    {
+     "start": 152.49,
+     "end": 152.65,
+     "word": " el"
+    },
+    {
+     "start": 152.67,
+     "end": 152.97,
+     "word": " gasto"
+    },
+    {
+     "start": 153.01,
+     "end": 153.16,
+     "word": " ya"
+    },
+    {
+     "start": 153.19,
+     "end": 153.34,
+     "word": " no"
+    },
+    {
+     "start": 153.36,
+     "end": 153.51,
+     "word": " me"
+    },
+    {
+     "start": 153.53,
+     "end": 154.04,
+     "word": " sorprende"
+    },
+    {
+     "start": 154.11,
+     "end": 154.26,
+     "word": " al"
+    },
+    {
+     "start": 154.28,
+     "end": 154.68,
+     "word": " cierre."
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "start": 155.04,
+   "end": 159.24,
+   "text": " El presupuesto, la hoja de cálculo y el cierre mensual son todo el sistema.",
+   "words": [
+    {
+     "start": 155.04,
+     "end": 155.19,
+     "word": " El"
+    },
+    {
+     "start": 155.21,
+     "end": 155.84,
+     "word": " presupuesto,"
+    },
+    {
+     "start": 155.92,
+     "end": 156.07,
+     "word": " la"
+    },
+    {
+     "start": 156.09,
+     "end": 156.33,
+     "word": " hoja"
+    },
+    {
+     "start": 156.37,
+     "end": 156.51,
+     "word": " de"
+    },
+    {
+     "start": 156.53,
+     "end": 156.92,
+     "word": " cálculo"
+    },
+    {
+     "start": 156.97,
+     "end": 157.07,
+     "word": " y"
+    },
+    {
+     "start": 157.08,
+     "end": 157.23,
+     "word": " el"
+    },
+    {
+     "start": 157.25,
+     "end": 157.59,
+     "word": " cierre"
+    },
+    {
+     "start": 157.64,
+     "end": 158.03,
+     "word": " mensual"
+    },
+    {
+     "start": 158.08,
+     "end": 158.27,
+     "word": " son"
+    },
+    {
+     "start": 158.3,
+     "end": 158.54,
+     "word": " todo"
+    },
+    {
+     "start": 158.58,
+     "end": 158.72,
+     "word": " el"
+    },
+    {
+     "start": 158.74,
+     "end": 159.18,
+     "word": " sistema."
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "start": 159.54,
+   "end": 162.34,
+   "text": " Y eso es todo por hoy, nos vemos en el siguiente.",
+   "words": [
+    {
+     "start": 159.54,
+     "end": 159.64,
+     "word": " Y"
+    },
+    {
+     "start": 159.65,
+     "end": 159.85,
+     "word": " eso"
+    },
+    {
+     "start": 159.88,
+     "end": 160.02,
+     "word": " es"
+    },
+    {
+     "start": 160.04,
+     "end": 160.29,
+     "word": " todo"
+    },
+    {
+     "start": 160.32,
+     "end": 160.52,
+     "word": " por"
+    },
+    {
+     "start": 160.55,
+     "end": 160.79,
+     "word": " hoy,"
+    },
+    {
+     "start": 160.83,
+     "end": 161.03,
+     "word": " nos"
+    },
+    {
+     "start": 161.05,
+     "end": 161.35,
+     "word": " vemos"
+    },
+    {
+     "start": 161.39,
+     "end": 161.54,
+     "word": " en"
+    },
+    {
+     "start": 161.56,
+     "end": 161.7,
+     "word": " el"
+    },
+    {
+     "start": 161.72,
+     "end": 162.27,
+     "word": " siguiente."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "_nota": "Mapa de copias del canon. «node scripts/sincronizar.mjs» copia cada archivo a las carpetas indicadas; «--comprobar» no escribe y sale 1 si alguna copia falta o difiere. Las rutas de «canon» son relativas a scripts/; los destinos, a la raíz del repo.",
+  "copias": [
+    { "canon": "comun/comun.mjs", "destinos": ["skills/guion/scripts", "skills/empaque/scripts", "skills/cortes/scripts", "skills/capitulos/scripts", "skills/retencion/scripts", "skills/referentes/scripts", "skills/shorts/scripts", "skills/comentarios/scripts", "skills/plan-semanal/scripts", "skills/seo/scripts", "skills/auditoria/scripts", "skills/evolucionar/scripts"] },
+    { "canon": "comun/lexico-es.json", "destinos": ["skills/guion/scripts", "skills/empaque/scripts", "skills/cortes/scripts", "skills/capitulos/scripts", "skills/retencion/scripts", "skills/referentes/scripts", "skills/shorts/scripts", "skills/comentarios/scripts", "skills/plan-semanal/scripts", "skills/seo/scripts", "skills/auditoria/scripts", "skills/evolucionar/scripts"] },
+    { "canon": "comun/gancho.mjs", "destinos": ["skills/guion/scripts", "skills/shorts/scripts", "skills/auditoria/scripts"] },
+    { "canon": "comun/titulo.mjs", "destinos": ["skills/empaque/scripts", "skills/referentes/scripts", "skills/auditoria/scripts"] },
+    { "canon": "guardia.mjs", "destinos": ["plantilla-agente/.claude/hooks"] },
+    { "canon": "guardia-reglas.json", "destinos": ["plantilla-agente/.claude/hooks"] }
+  ]
+}

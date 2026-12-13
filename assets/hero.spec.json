@@ -1,0 +1,17 @@
+{
+  "slug": "youtube-architect",
+  "nombre": "YouTube Architect",
+  "kicker": "Architect · YouTube",
+  "titulo": ["Tu agente de", "YouTube"],
+  "acentoLinea": 1,
+  "lema": "Sales con un agente que prepara tu guion, tu título con miniatura, tus cortes y tus capítulos.",
+  "chips": ["Claude Code", "Guion y cortes", "Retención con datos"],
+  "motivo": "linea-tiempo",
+  "en": {
+    "kicker": "Architect · YouTube",
+    "titulo": ["Your YouTube", "agent"],
+    "acentoLinea": 0,
+    "lema": "Leave with an agent that preps your script, title and thumbnail, cuts and chapters.",
+    "chips": ["Claude Code", "Script and cuts", "Retention from data"]
+  }
+}
