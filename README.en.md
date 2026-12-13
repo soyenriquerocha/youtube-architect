@@ -1,18 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/hero-dark-en-static.svg">
-    <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/hero-light-en-static.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-en.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-en.svg">
-    <img alt="YouTube Architect: your YouTube agent. Leave with an agent that preps your script, your title with thumbnail, your cuts and your chapters." src="assets/hero-dark-en.svg" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-en-static.svg">
+    <img alt="YouTube Architect: it interviews you and builds your channel agent: scripts, titles, thumbnails and retention" src="assets/hero-en.svg" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude_Code-Plugin-FA8625?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Claude Code plugin"></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Claude_Code-Plugin-FF0033?style=for-the-badge&logo=claude&logoColor=white&labelColor=0A0A0B" alt="Claude Code plugin"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge&labelColor=0A0A0B" alt="MIT License"></a>
-  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-FA8625?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
-  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-0A0A0B?style=for-the-badge&labelColor=0A0A0B" alt="Español"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/Lang-English-FF0033?style=for-the-badge&labelColor=0A0A0B" alt="English"></a>
 </p>
 
 <p align="center"><b>Your YouTube channel, with an agent that already knows how you talk, what you are going to record and where people drop off.</b></p>
@@ -41,6 +38,11 @@ better every week with your results.
 ---
 
 ## What it looks like
+
+<p align="center"><img src="assets/conversacion-en.svg" alt="Example conversation with YouTube Architect" width="100%"></p>
+
+<details>
+<summary>Show the conversation as text</summary>
 
 ```text
 You       /youtube-architect:empezar
@@ -72,6 +74,8 @@ Claude    Done. Your agent lives in this folder: CLAUDE.md, memoria/, rules,
           (a draft, nothing was sent).
 ```
 
+</details>
+
 ## Quick start
 
 In your terminal:
@@ -86,9 +90,16 @@ Or inside Claude Code: `/plugin marketplace add soyenriquerocha/youtube-architec
 Then open **your project folder** in Claude Code and type `/youtube-architect:empezar`, or just say it: "set up my YouTube
 agent". The interview takes a few minutes.
 
+<p align="center"><img src="assets/como-funciona-en.svg" alt="How YouTube Architect works in 5 steps: interview, plan, your yes, your agent and weekly improvement" width="100%"></p>
+
 ## What it builds for you
 
 Everything lives in your project, never inside the plugin:
+
+<p align="center"><img src="assets/tu-agente-en.svg" alt="The folder YouTube Architect builds in your project" width="100%"></p>
+
+<details>
+<summary>Show the tree as text</summary>
 
 ```
 CLAUDE.md                                who you are, what your agent does, its rules and which skill to use when
@@ -104,6 +115,8 @@ ESTADO.md                                what was done, what's next and what was
 env.example                              the list of keys, empty and commented
 ```
 
+</details>
+
 - **`CLAUDE.md`** is the sheet Claude reads every time you open the folder. Under 200 lines.
 - **`memoria/`** is your agent's notebook. You can read it and change it any time.
 - **`trabajo/`** keeps each piece with a receipt: what it is, where each number came from and what's missing.
@@ -111,6 +124,11 @@ env.example                              the list of keys, empty and commented
   video did, so the agent learns from your numbers and not from someone else's averages.
 
 ## Skills
+
+<p align="center"><img src="assets/skills-en.svg" alt="YouTube Architect skills: what you say and what happens" width="100%"></p>
+
+<details>
+<summary>Show the skills table</summary>
 
 | What you say | What happens |
 |---|---|
@@ -125,9 +143,11 @@ env.example                              the list of keys, empty and commented
 | "Help me with the comments" | `comentarios` sorts them into 6 bins, drafts replies in your voice (you post them) and saves the video ideas |
 | "What do I post this week?" | `plan-semanal` builds a plan that fits your hours (a script checks it), with a plan B for half the time |
 | "Write my description" | `seo` writes description, tags and hashtags within YouTube's limits |
-| "Review my channel" | `auditoria` checks 5 fronts with your data and ends in a 4-week experiment |
+| "Review my channel" | `auditoria` checks 5 areas with your data and ends in a 4-week experiment |
 | "Evolve my agent" | `evolucionar` reviews your results and proposes changes to its memory; applies them on your "yes" |
 | "I want to use it without the plugin" | `exportar` copies the skills into your project (`.claude/skills/`) |
+
+</details>
 
 Each skill also works on its own, even if you skipped the interview.
 
@@ -165,6 +185,8 @@ folder, expires after 30 days (the skills remind you) and commenters' names are 
 only so you can reply.
 
 ## How it keeps you safe
+
+<p align="center"><img src="assets/guardia-en.svg" alt="Every action goes through the guard: it goes through, asks you or refuses" width="100%"></p>
 
 - **Nothing goes out without your "yes".** Publishing, sending messages or spending always starts as a draft. The
   guard (a program that checks every action before it happens) asks for your permission and refuses when Claude runs
